@@ -105,8 +105,11 @@ Website observations do not establish demand, quality or pricing. The AI feature
 
 ## Peer review
 
-Not done yet. A classmate will open a source, trace one finding into the decision, and question an assumption in a GitHub issue. The issue link, our response, the linked change and the retry result will be added here.
+Requested on 2026-12-03 in [feedback issue #2](https://github.com/JishnuMukh/IS117-group-business/issues/2). The issue asks a classmate to open Wyzant, report what they see, and question our assumption about showing prices and available times before signup. A reviewer has not yet been named; peer feedback, our decision, any linked change, and the retry result remain pending.
+
+While waiting for a reviewer, the assignment asks the team to contact Professor Williams. That contact has not yet been recorded.
 
 ## Open items
 
-- Record the peer review issue, our decision and the retry.
+- Arrange a peer reviewer for issue #2 and contact Professor Williams while waiting, as required by the assignment.
+- Record the peer feedback and our decision with a reason, link any resulting commit or PR to #2, and request a reviewer retry before closing the issue.
