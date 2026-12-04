@@ -1,6 +1,6 @@
 # Group business research: student tutoring booking
 
-**Status: DRAFT.** The first draft and the source summaries were produced with AI assistance (Claude), directed by Jishnu. The observations below are paraphrased from each page as it appeared on 2026-11-23. **No team member has verified them against the pages yet.** Verification is listed as pending in the contributions section. An AI recheck on 2026-12-03 is recorded in the recheck log.
+**Status: DRAFT.** The first draft and the source summaries were produced with AI assistance (Claude), directed by Jishnu. The observations below are paraphrased from each page as it appeared on 2026-11-23. Jishnu checked them against the pages on 2026-12-03 and an AI recheck was done the same day (see the recheck log). Rajveer's verification is pending.
 
 ## Team
 
@@ -47,7 +47,7 @@ Observations are what each page showed. Interpretations are tentative readings a
 ## Recheck log
 
 - 2026-12-03, AI recheck (Claude, directed by Jishnu) of the live homepage text of each page. R3 matched the draft. R1 matched except that city shortcuts and a Find a Tutor link were not seen in the main page text (they may be in the header or footer, which were not read), so they were removed. R2 had one error (grade level first and a short form), corrected above. Pages may change over time.
-- Team member verification is still pending. Record here who opened each page and on what date.
+- 2026-12-03, Jishnu opened R1, R2 and R3 himself and compared them with the draft as corrected above. Rajveer's check of the pages is still pending; he can add his own line here with his own date.
 
 ## Evidence and assumptions
 
@@ -97,7 +97,7 @@ Website observations do not establish demand, quality or pricing. The AI feature
 | Rajveer | To add | To add | To add |
 
 - Source gathering and first draft text: AI-assisted (Claude), directed by Jishnu.
-- Verification of every source observation: AI recheck done on 2026-12-03 (see the recheck log); verification by a team member is pending.
+- Verification of the source observations: AI recheck and Jishnu's own check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer's verification is pending.
 
 ## Peer review
 
@@ -105,7 +105,7 @@ Not done yet. A classmate will open a source, trace one finding into the decisio
 
 ## Open items
 
-- Verify R1 to R3 against the pages and record who checked each.
+- Record Rajveer's check of R1 to R3 if he does one.
 - Fill in each member's actual contributions.
 - Record the peer review issue, our decision and the retry.
 - Decide whether the business, Position A and Persona 1 are confirmed by both members.
