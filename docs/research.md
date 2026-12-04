@@ -1,6 +1,6 @@
 # Group business research: student tutoring booking
 
-**Status: DRAFT.** The first draft and the source summaries were produced with AI assistance (Claude), directed by Jishnu. The observations below are paraphrased from each page as it appeared on 2026-11-23. Jishnu checked them against the pages on 2026-12-03 and an AI recheck was done the same day (see the recheck log). Rajveer's verification is pending.
+**Status: DRAFT.** The first draft and the source summaries were produced with AI assistance (Claude), directed by Jishnu. The observations below are paraphrased from each page as it appeared on 2026-11-23. Jishnu checked them against the pages on 2026-12-03 and an AI recheck was done the same day (see the recheck log). Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded below.
 
 ## Team
 
@@ -15,7 +15,7 @@ How can a student book one tutoring session without having to guess the price or
 
 ## Business and one workflow
 
-- Business (proposed, team to confirm): a small tutoring service where students book one-on-one sessions with peer tutors.
+- Business (team agreement reported by Rajveer on 2026-12-03): a small tutoring service where students book one-on-one sessions with peer tutors.
 - Workflow: a student picks a tutor, picks an open time slot, and confirms one session.
 - Customer task to solve: confirm a single booking for a chosen tutor and time.
 
@@ -47,7 +47,8 @@ Observations are what each page showed. Interpretations are tentative readings a
 ## Recheck log
 
 - 2026-12-03, AI recheck (Claude, directed by Jishnu) of the live homepage text of each page. R3 matched the draft. R1 matched except that city shortcuts and a Find a Tutor link were not seen in the main page text (they may be in the header or footer, which were not read), so they were removed. R2 had one error (grade level first and a short form), corrected above. Pages may change over time.
-- 2026-12-03, Jishnu opened R1, R2 and R3 himself and compared them with the draft as corrected above. Rajveer's check of the pages is still pending; he can add his own line here with his own date.
+- 2026-12-03, Jishnu opened R1, R2 and R3 himself and compared them with the draft as corrected above. Rajveer's separate Wyzant observation is recorded below.
+- 2026-11-30, Rajveer Sharma (@rajveer-r-sharma) reported opening [Wyzant's homepage](https://www.wyzant.com/). He saw no pricing or available appointment times. Under “Finding the perfect tutor is easy,” he saw “Choose your tutor,” “Share your goals,” and “Book your lesson.” This observation covers the homepage and those details only.
 
 ## Evidence and assumptions
 
@@ -62,7 +63,7 @@ Observations are what each page showed. Interpretations are tentative readings a
 
 - **Position A, browse first:** show tutors, open slots and the session price together, so a student picks a slot directly. Strength: removes guessing. Risk: needs accurate availability data.
 - **Position B, match first:** ask a few questions (subject, course level), then recommend a tutor and open slots. Strength: helps students who do not know whom to choose. Risk: adds steps before the student sees a price.
-- Chosen (proposed, team to confirm): Position A, because both tutoring references defer times and price while the booking reference shows slot choice. B stays a possible later feature.
+- Chosen (team agreement reported by Rajveer on 2026-12-03): Position A, because both tutoring references defer times and price while the booking reference shows slot choice. B stays a possible later feature.
 
 ## Two persona hypotheses (fictional, not interviews)
 
@@ -74,9 +75,13 @@ Observations are what each page showed. Interpretations are tentative readings a
 | Information needed | Times, price, subject fit | Recurring availability, reschedule rules |
 | Evidence or assumption | Hypothesis | Hypothesis |
 
-## Audience choice (proposed)
+## Audience choice
 
-Persona 1. Her task, booking a single session, is small and observable. Persona 2 is deferred. This research does not show that students want this service, or how many would use it.
+Persona 1, confirmed as the team focus by Rajveer on 2026-12-03. Her task, booking a single session, is small and observable. Persona 2 is deferred. This research does not show that students want this service, or how many would use it.
+
+### Reason for the choice
+
+Rajveer explained that showing the session price and open times before signup could prevent wasted time, build trust and reduce uncertainty about fees. He also suggested that delaying the price behind information and registration could cause visitors to leave. These are expected benefits to test; the homepage observation does not establish hidden fees or actual abandonment.
 
 ## Source to decision to check
 
@@ -94,10 +99,10 @@ Website observations do not establish demand, quality or pricing. The AI feature
 | Member | Research | Review | Decision |
 | --- | --- | --- | --- |
 | Jishnu | To add | To add | To add |
-| Rajveer | To add | To add | To add |
+| Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps. | Compared those observations with the draft’s homepage claims in discussion with the AI assistant. | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
 
 - Source gathering and first draft text: AI-assisted (Claude), directed by Jishnu.
-- Verification of the source observations: AI recheck and Jishnu's own check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer's verification is pending.
+- Verification of the source observations: AI recheck and Jishnu's own check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded above.
 
 ## Peer review
 
@@ -105,7 +110,7 @@ Not done yet. A classmate will open a source, trace one finding into the decisio
 
 ## Open items
 
-- Record Rajveer's check of R1 to R3 if he does one.
-- Fill in each member's actual contributions.
+- Fill in Jishnu's contribution table row.
 - Record the peer review issue, our decision and the retry.
-- Decide whether the business, Position A and Persona 1 are confirmed by both members.
+
+Research-record update assisted by Codex, using Rajveer’s observations, reasoning and reported team agreement from this chat.
