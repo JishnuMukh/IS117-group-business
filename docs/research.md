@@ -98,7 +98,7 @@ Website observations do not establish demand, quality or pricing. The AI feature
 
 | Member | Research | Review | Decision |
 | --- | --- | --- | --- |
-| Jishnu | To add | To add | To add |
+| Jishnu | Created the repository and invited Rajveer; directed the AI-assisted research on R1 to R3 and the first draft. | Checked R1 to R3 against the live pages on 2026-12-03 and compared them with the corrected draft. | Agreed with Rajveer on the proposed business (the AI suggested it); accepted the AI correction to the R2 observation. |
 | Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps. | Compared those observations with the draft’s homepage claims in discussion with the AI assistant. | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
 
 - Source gathering and first draft text: AI-assisted (Claude), directed by Jishnu.
