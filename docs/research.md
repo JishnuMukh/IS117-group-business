@@ -54,8 +54,8 @@ Observations are what each page showed. Interpretations are tentative readings a
 
 | Item | Status |
 | --- | --- |
-| R1 and R2 homepages show no price or open time slots | Observation (pending team verification) |
-| R3 shows slot picking and self-rescheduling | Observation (pending team verification) |
+| R1 and R2 homepages show no price or open time slots | Jishnu reports checking both on 2026-12-03. Rajveer independently reported this homepage observation for R1 on 2026-11-30. |
+| R3 shows slot picking and self-rescheduling | Jishnu reports checking R3 against the corrected draft on 2026-12-03. |
 | Students want price and times before signing up | Assumption, not tested |
 | Peer tutors would fit a small campus service | Assumption, not tested |
 
@@ -94,7 +94,7 @@ Rajveer explained that showing the session price and open times before signup co
 
 Website observations do not establish demand, quality or pricing. The AI feature is optional and not planned yet.
 
-## Contributions (to be filled in by each member from what they actually did)
+## Contributions
 
 | Member | Research | Review | Decision |
 | --- | --- | --- | --- |
@@ -110,7 +110,6 @@ Not done yet. A classmate will open a source, trace one finding into the decisio
 
 ## Open items
 
-- Fill in Jishnu's contribution table row.
 - Record the peer review issue, our decision and the retry.
 
-Research-record update assisted by Codex, using Rajveer’s observations, reasoning and reported team agreement from this chat.
+Research-record update assisted by Codex, using Rajveer’s observations, reasoning and reported team agreement from this chat, plus Jishnu’s existing recheck log and commits. Jishnu’s own contribution row is preserved from his latest commit.
