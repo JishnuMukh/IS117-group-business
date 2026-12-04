@@ -98,18 +98,19 @@ Website observations do not establish demand, quality or pricing. The AI feature
 
 | Member | Research | Review | Decision |
 | --- | --- | --- | --- |
-| Jishnu | Created the repository and invited Rajveer; directed the research on R1 to R3 and the first draft. | Checked R1 to R3 against the live pages on 2026-12-03 and compared them with the corrected draft. | Agreed with Rajveer on the proposed business; accepted the correction to the R2 observation. |
-| Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps. | Compared those observations with the draft’s homepage claims. | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
+| Jishnu | Created the repository and invited Rajveer; directed the research on R1 to R3 and the first draft. | Checked R1 to R3 against the live pages on 2026-12-03 and compared them with the corrected draft. Reviewed Rajveer's request in issue #2 (Wyzant homepage) on 2026-12-03 and opened issue #5 asking Rajveer to review the Varsity Tutors observation. | Agreed with Rajveer on the proposed business; accepted the correction to the R2 observation. |
+| Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps. | Compared those observations with the draft’s homepage claims. Opened issue #2 asking for a review of the Wyzant homepage observation. His own review of issue #5 is pending. | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
 
 - Verification of the source observations: Jishnu's check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded above.
 
 ## Peer review
 
-Requested on 2026-12-03 in [feedback issue #2](https://github.com/JishnuMukh/IS117-group-business/issues/2). The issue asks a classmate to open Wyzant, report what they see, and question our assumption about showing prices and available times before signup. A reviewer has not yet been named; peer feedback, our decision, any linked change, and the retry result remain pending.
+The two team members are reviewing each other's work. No outside classmate has reviewed the record.
 
-While waiting for a reviewer, the assignment asks the team to contact Professor Williams. That contact has not yet been recorded.
+- [Issue #2](https://github.com/JishnuMukh/IS117-group-business/issues/2): Rajveer's request for a source check of the Wyzant homepage (R1). Jishnu reviewed it on 2026-12-03 and questioned whether price and open times should come before tutor fit. The team's response, any linked change and the retry result are pending.
+- [Issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5): Jishnu's request for a source check of the Varsity Tutors homepage (R2). Rajveer's own review is pending. An AI-assisted preliminary response was posted there on 2026-12-03 and is not counted as his review. Issue #4 was a duplicate and is closed.
 
 ## Open items
 
-- Arrange a peer reviewer for issue #2 and contact Professor Williams while waiting, as required by the assignment.
-- Record the peer feedback and our decision with a reason, link any resulting commit or PR to #2, and request a reviewer retry before closing the issue.
+- Rajveer's own source check and assumption question on issue #5.
+- Team response to each review (fix, investigate, save for later, or decline, with a reason), any resulting commit or PR linked to the issue, a request for the reviewer to retry, and the retry outcome before each issue is closed.
