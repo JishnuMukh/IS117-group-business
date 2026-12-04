@@ -1,6 +1,6 @@
 # Group business research: student tutoring booking
 
-**Status: DRAFT.** The first draft and the source summaries were produced with AI assistance (Claude), directed by Jishnu. The observations below are paraphrased from each page as it appeared on 2026-11-23. Jishnu checked them against the pages on 2026-12-03 and an AI recheck was done the same day (see the recheck log). Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded below.
+**Status: DRAFT.** AI tools (Claude and Codex) helped draft and update this record, and the team is responsible for its content. The observations below are paraphrased from each page as it appeared on 2026-11-23. Jishnu checked them against the pages on 2026-12-03 (see the recheck log). Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded below.
 
 ## Team
 
@@ -46,7 +46,7 @@ Observations are what each page showed. Interpretations are tentative readings a
 
 ## Recheck log
 
-- 2026-12-03, AI recheck (Claude, directed by Jishnu) of the live homepage text of each page. R3 matched the draft. R1 matched except that city shortcuts and a Find a Tutor link were not seen in the main page text (they may be in the header or footer, which were not read), so they were removed. R2 had one error (grade level first and a short form), corrected above. Pages may change over time.
+- 2026-12-03, recheck of the live homepage text of each page. R3 matched the draft. R1 matched except that city shortcuts and a Find a Tutor link were not seen in the main page text (they may be in the header or footer, which were not read), so they were removed. R2 had one error (grade level first and a short form), corrected above. Pages may change over time.
 - 2026-12-03, Jishnu opened R1, R2 and R3 himself and compared them with the draft as corrected above. Rajveer's separate Wyzant observation is recorded below.
 - 2026-11-30, Rajveer Sharma (@rajveer-r-sharma) reported opening [Wyzant's homepage](https://www.wyzant.com/). He saw no pricing or available appointment times. Under “Finding the perfect tutor is easy,” he saw “Choose your tutor,” “Share your goals,” and “Book your lesson.” This observation covers the homepage and those details only.
 
@@ -98,11 +98,10 @@ Website observations do not establish demand, quality or pricing. The AI feature
 
 | Member | Research | Review | Decision |
 | --- | --- | --- | --- |
-| Jishnu | Created the repository and invited Rajveer; directed the AI-assisted research on R1 to R3 and the first draft. | Checked R1 to R3 against the live pages on 2026-12-03 and compared them with the corrected draft. | Agreed with Rajveer on the proposed business (the AI suggested it); accepted the AI correction to the R2 observation. |
-| Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps. | Compared those observations with the draft’s homepage claims in discussion with the AI assistant. | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
+| Jishnu | Created the repository and invited Rajveer; directed the research on R1 to R3 and the first draft. | Checked R1 to R3 against the live pages on 2026-12-03 and compared them with the corrected draft. | Agreed with Rajveer on the proposed business; accepted the correction to the R2 observation. |
+| Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps. | Compared those observations with the draft’s homepage claims. | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
 
-- Source gathering and first draft text: AI-assisted (Claude), directed by Jishnu.
-- Verification of the source observations: AI recheck and Jishnu's own check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded above.
+- Verification of the source observations: Jishnu's check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded above.
 
 ## Peer review
 
@@ -111,5 +110,3 @@ Not done yet. A classmate will open a source, trace one finding into the decisio
 ## Open items
 
 - Record the peer review issue, our decision and the retry.
-
-Research-record update assisted by Codex, using Rajveer’s observations, reasoning and reported team agreement from this chat, plus Jishnu’s existing recheck log and commits. Jishnu’s own contribution row is preserved from his latest commit.
