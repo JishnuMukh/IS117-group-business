@@ -1,6 +1,6 @@
 # Group business research: student tutoring booking
 
-**Status: DRAFT.** The first draft and the source summaries were produced with AI assistance (Claude), directed by Jishnu. The observations below are paraphrased from each page as it appeared on 2026-11-23. **No team member has verified them against the pages yet.** Verification is listed as pending in the contributions section.
+**Status: DRAFT.** The first draft and the source summaries were produced with AI assistance (Claude), directed by Jishnu. The observations below are paraphrased from each page as it appeared on 2026-11-23. **No team member has verified them against the pages yet.** Verification is listed as pending in the contributions section. An AI recheck on 2026-12-03 is recorded in the recheck log.
 
 ## Team
 
@@ -31,18 +31,23 @@ Observations are what each page showed. Interpretations are tentative readings a
 
 ### R1 Wyzant
 
-- Observation: the homepage presents a large network of independent tutors and lists three steps (choose a tutor, share goals, book a lesson) without explaining them. It offers subject and city shortcuts, a Find a Tutor link and a first-hour Good Fit Guarantee. It shows no prices, calendars or availability on the homepage.
+- Observation: the homepage presents a large network of independent tutors and lists three steps (choose a tutor, share goals, book a lesson) without explaining them. It offers trending subject shortcuts and a Good Fit Guarantee on the first hour with a new tutor. It shows no prices, calendars or availability on the homepage.
 - Interpretation (tentative): trust is emphasized, but a student must go further to learn the cost and the times.
 
 ### R2 Varsity Tutors
 
-- Observation: the homepage asks first for a learner grade level and offers a chat, a short form and a matching quiz. It says a team member can discuss availability and pricing, and shows no booking calendar, time slots or prices.
+- Observation: the homepage leads with a chat box asking what the visitor needs help with, plus topic buttons. A section says a few quick questions lead to a recommended plan and a matched tutor. The page says the team can discuss tutoring options, availability and pricing, shows a phone number, and shows no prices, booking calendar or time slots. (Corrected 2026-12-03: the first draft said the homepage asked for a grade level first and had a short form; neither was found.)
 - Interpretation (tentative): it guides students with questions, and defers times and price to a conversation.
 
 ### R3 Calendly (adjacent)
 
 - Observation: hosts set availability, share a booking link, and the invitee picks a slot. Invitees can reschedule on their own, reminders are sent, and a deposit can be collected at booking. The homepage shows no pricing tiers.
 - Interpretation (tentative): a useful pattern for the booking step only (slot choice and self-rescheduling). It is not a tutoring service, so its audience differs.
+
+## Recheck log
+
+- 2026-12-03, AI recheck (Claude, directed by Jishnu) of the live homepage text of each page. R3 matched the draft. R1 matched except that city shortcuts and a Find a Tutor link were not seen in the main page text (they may be in the header or footer, which were not read), so they were removed. R2 had one error (grade level first and a short form), corrected above. Pages may change over time.
+- Team member verification is still pending. Record here who opened each page and on what date.
 
 ## Evidence and assumptions
 
@@ -92,7 +97,7 @@ Website observations do not establish demand, quality or pricing. The AI feature
 | Rajveer | To add | To add | To add |
 
 - Source gathering and first draft text: AI-assisted (Claude), directed by Jishnu.
-- Verification of every source observation: pending, to be done by a team member.
+- Verification of every source observation: AI recheck done on 2026-12-03 (see the recheck log); verification by a team member is pending.
 
 ## Peer review
 
