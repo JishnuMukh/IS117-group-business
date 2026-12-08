@@ -218,9 +218,13 @@ Setup: Node 22 or newer, then `npm ci`, `npm run setup:browser` and `npm run che
 | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Rule tests (booking, saving, matching, damaged data)                                                   | 19 passed on 2026-12-08                                                                                                             |
 | Browser tests (both versions: book, reload, cancel, keyboard, phone width, accessibility scan, errors) | 22 passed on 2026-12-08 in a local run. The accessibility scan is only a stand-in locally; the real scan runs in the publish check. |
-| Publish check (format, lint, tests, accessibility, then publish)                                       | Result recorded below once it has run                                                                                               |
+| Publish check (format, lint, tests, accessibility, then publish)                                       | Passed on 2026-12-08 (run #11, commit 58c4c8b), then the site was published to GitHub Pages                                         |
 | Keyboard check by a person (Rajveer)                                                                   | Assigned, not done                                                                                                                  |
 | Phone check on a real phone (Rajveer)                                                                  | Assigned, not done                                                                                                                  |
+
+### Live check
+
+On 2026-12-08 I opened both live versions in a real browser, confirmed one demo booking in each, reloaded, found the same reference in "My demo bookings" with that time no longer offered, and cancelled it. This was one person on one computer; nobody else has tried it yet.
 
 ### Steps compared (my own count, not a user result)
 
