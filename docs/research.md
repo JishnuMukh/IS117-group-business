@@ -152,8 +152,8 @@ Kept small on purpose: no accounts, no payments, no real tutors, no recurring se
    - Steps: open Version B, choose a subject, keep or change the days, press "Find my tutor".
    - Expected result: one tutor with a price and open times. If nobody has an open time, a sentence says so and no booking form appears.
 3. **Book one session (both versions).** As Maya, I want to confirm one time with one tutor, so that I know it is set.
-   - Steps: pick a time, press "Confirm demo booking".
-   - Expected result: a message with the tutor, time, price and reference code. If I press confirm without picking a time, I see "Choose a time before confirming." and nothing is saved.
+   - Steps: pick a time (in Version A, also choose the subject for the session), press "Confirm demo booking".
+   - Expected result: a message with the tutor, subject, time, price and reference code. If I press confirm without picking a time, I see "Choose a time before confirming." and nothing is saved.
 4. **Find my booking again (both versions).** As Maya, I want my booking to still be there when I come back, so that I do not worry it was lost.
    - Steps: confirm a booking, reload the page in the same browser.
    - Expected result: the booking is listed under "My demo bookings" with the same reference, and that time is no longer offered.
@@ -164,7 +164,7 @@ Kept small on purpose: no accounts, no payments, no real tutors, no recurring se
 ### What JavaScript stores, and how it is found after a reload
 
 - Where: the browser's `localStorage`, under the key `peerTutoringDemoBookings`.
-- What: a list of bookings. Each has a reference code, a tutor id, a time id, the price and the time it was confirmed. It holds no name, email, phone number or other personal detail, and the site has no field that asks for one.
+- What: a list of bookings. Each has a reference code, a tutor id, a time id, the price and the time it was confirmed. Since 2026-12-08 each also has the subject chosen for the session (added after the outside classmate's reply, see Improve); bookings saved before that still load and show without a subject. It holds no name, email, phone number or other personal detail, and the site has no field that asks for one.
 - How it is found: when either page loads it reads the list, drops anything damaged or pointing at a time that does not exist, and draws "My demo bookings" and the open times from it. Both versions use the same key, so a booking made in one shows in the other.
 - If the browser refuses to save (for example in a private window), the confirmation says the booking will be gone after a reload.
 
@@ -193,11 +193,14 @@ Jishnu drafted the plan, so Rajveer's rows are proposals until he confirms them.
 
 ### Peer explain-back
 
-An outside classmate is asked to explain the customer task back, in their own words, before trying it. Not done yet. The request is prepared and the reply will be recorded here when it arrives, as it came.
+Outside classmate, 2026-12-08 (not on the team; the same classmate who reviewed my other IS117 work). Before opening either link they were asked what they expected a student would need to see to book a tutoring session. This is a summary of their reply, written by me from what they sent; it is not a verbatim copy.
+
+- They expected to see: the subject or class, which tutors are free, the price, the open time slots, how long a session is, and whether it is in person or online.
+- What this told the team: price and open times were on their list, which fits the research decision. Session length and in person or online were not in the first versions of the demo, and the first try below shows that they looked for them. They are added in the change described under Improve (made-up demo wording, like the rest of the demo data).
 
 ## Build A/B
 
-Status: both versions are built and their automated tests pass. The outside student's try, Rajveer's checks and the final choice are still open, and each one is marked below.
+Status: both versions are built and their automated tests pass. One outside classmate has tried both versions (2026-12-08) and their reply is recorded below. Rajveer's checks are still open and are marked below. The change made after the classmate's try is in Improve and has not been retried yet.
 
 ### Live versions and repository
 
@@ -216,28 +219,37 @@ Setup: Node 22 or newer, then `npm ci`, `npm run setup:browser` and `npm run che
 
 | Check                                                                                                  | Result                                                                                                                              |
 | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Rule tests (booking, saving, matching, damaged data)                                                   | 19 passed on 2026-12-08                                                                                                             |
-| Browser tests (both versions: book, reload, cancel, keyboard, phone width, accessibility scan, errors) | 22 passed on 2026-12-08 in a local run. The accessibility scan is only a stand-in locally; the real scan runs in the publish check. |
-| Publish check (format, lint, tests, accessibility, then publish)                                       | Passed on 2026-12-08 (run #11, commit 58c4c8b), then the site was published to GitHub Pages                                         |
+| Rule tests (booking, saving, matching, damaged data)                                                   | 21 passed on 2026-12-08                                                                                                             |
+| Browser tests (both versions: book, reload, cancel, keyboard, phone width, accessibility scan, errors) | 27 passed on 2026-12-08 in a local run. The accessibility scan is only a stand-in locally; the real scan runs in the publish check. |
+| Publish check (format, lint, tests, accessibility, then publish)                                       | Passed on 2026-12-08 (run #15, commit 8abd611, after the change in Improve), then the site was published to GitHub Pages            |
 | Keyboard check by a person (Rajveer)                                                                   | Assigned, not done                                                                                                                  |
 | Phone check on a real phone (Rajveer)                                                                  | Assigned, not done                                                                                                                  |
 
 ### Live check
 
-On 2026-12-08 I opened both live versions in a real browser, confirmed one demo booking in each, reloaded, found the same reference in "My demo bookings" with that time no longer offered, and cancelled it. This was one person on one computer; nobody else has tried it yet.
+On 2026-12-08 I opened both live versions in a real browser, confirmed one demo booking in each, reloaded, found the same reference in "My demo bookings" with that time no longer offered, and cancelled it. This was one person on one computer. After the change in Improve was published (run #15) I opened both live pages again and saw the new subject list, the session note and the "Your choice" line; I did not repeat a full booking by hand, because the automated tests cover it.
 
 ### Steps compared (my own count, not a user result)
 
-- Version A: two actions after the page loads (pick a time, confirm). The price is on screen on arrival.
+- Version A: three actions after the page loads once a subject is needed (choose the subject, pick a time, confirm). The price is on screen on arrival. Before 2026-12-08 it was two actions, because a booking carried no subject.
 - Version B: four actions after the page loads (choose a subject, press "Find my tutor", pick a time, confirm). The price appears after the match.
 
 ### Outside student
 
-Not done yet. One student outside the team is asked to try the same task in both versions with no coaching, and to say what they saw and where they got stuck. Their reply will be pasted here as it came, with the date.
+Outside classmate, 2026-12-08 (not on the team; the same classmate who reviewed my other IS117 work). They tried both versions with no coaching from me. This is a summary of their reply, written by me from what they sent; it is not a verbatim copy. The times are their own estimates, not a stopwatch measurement.
+
+|                      | Version A (browse first)                                                                                                                                | Version B (match first)                                                                                                                                                                                               |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Finished the task    | Yes, in about 10 seconds. They saw price and times on load.                                                                                             | Yes, in about 15 seconds, after cancelling their first booking. They saw the price only after "Find my tutor".                                                                                                        |
+| What they booked     | Ava, Tue 4:00 PM, $18 (reference TUT-VTNSDN)                                                                                                            | Ava, Thu 6:00 PM, $18 (reference TUT-4BFUT2)                                                                                                                                                                          |
+| After a reload       | Booking still listed                                                                                                                                    | Booking still listed                                                                                                                                                                                                  |
+| Problems they raised | No way to choose which subject Ava is booked for. On a phone, Confirm sits below all five tutor cards. Times have no calendar dates. No subject filter. | Only one tutor is shown, so Dev ($22) is hidden. No "Your choice" line. The old "Cancelled TUT-VTNSDN" message stayed after the new booking. The booking row does not show the subject. Times have no calendar dates. |
+
+Which they would use: Version A, ideally with Version B's subject dropdown added as a filter.
 
 ### Version I would launch (provisional)
 
-Version A. It matches the research decision, and it has fewer actions and shows the price on arrival. This choice is provisional: the outside student's try can change it, and if it does the change and the reason will be written here.
+Version A. It matches the research decision, it shows the price and open times on arrival, and the one outside classmate who tried both picked it, with Version B's subject choice added as a filter. That is now done in Version A (see Improve). It is still one student's view, so the choice stays open until the retry and Rajveer's checks are in.
 
 ### What each teammate built and checked
 
@@ -250,10 +262,37 @@ Issue #2 response (from Jishnu; Rajveer has not replied): investigate. Build bot
 
 ## Improve
 
-Status: waiting. Nothing below is a result yet. This section will hold, in order: the outside student's first try, the one change made because of it, their retry, and what still needs work.
+Status: one change round is made and published (2026-12-08, run #15). The outside classmate has not retried yet, so every change below is marked "not yet retried". Rajveer's checks are still assigned, not done.
 
-- Version I would launch: Version A for now (see Build A/B).
-- Outside student's first try: not received yet.
-- Change made because of it: none yet.
-- Retry by the same student: not done yet.
-- Each teammate's work and what each checked: see Build A/B. Rajveer's checks are still assigned, not done.
+### First try (feedback)
+
+See "Outside student" in Build A/B for what the classmate did and said. The same classmate is to repeat the task after the change.
+
+### Decisions on each point they raised
+
+| What they said                                                                                      | Decision             | Why                                                                                                                                                                                                                                                                                                                                             |
+| --------------------------------------------------------------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| No way to choose which subject Ava is booked for (A); the booking row does not show the subject (B) | Fixed                | A booking now needs a subject. Version A has a "Subject for your session" choice that also filters the tutors; a tutor who teaches several subjects cannot be confirmed until one is chosen. Version B passes along the subject already chosen. The booking row and the confirmation show it, for example "Ava (Calculus I), Tue 4:00 PM, $18". |
+| No subject filter (A)                                                                               | Fixed                | The same Version A choice shows only tutors who teach that subject.                                                                                                                                                                                                                                                                             |
+| No "Your choice" line (B)                                                                           | Fixed                | Version B now shows a line with the tutor, subject, time and price as soon as a time is picked. Version A has the same line.                                                                                                                                                                                                                    |
+| The old "Cancelled ..." message stayed after a new booking (B)                                      | Fixed                | The message is cleared when a new match is requested or a new booking is confirmed.                                                                                                                                                                                                                                                             |
+| Expected session length and in person or online                                                     | Fixed (demo wording) | Both versions say "50-minute session, online or on campus." This is made-up demo wording like the rest of the demo data.                                                                                                                                                                                                                        |
+| Times have no calendar dates (both)                                                                 | Saved for later      | The demo uses weekly times that repeat. Real dates need a calendar rule and more data than this demo has. It is the clearest next step.                                                                                                                                                                                                         |
+| On a phone, Confirm sits below all five cards (A)                                                   | Saved for later      | The subject choice shortens the list, but Confirm still follows the cards. Moving the confirm area needs a layout change that should be checked on a real phone, which is Rajveer's assigned check.                                                                                                                                             |
+| Only one tutor is shown (B), so Dev at $22 is hidden                                                | Not changed          | Showing one matched tutor is what Version B is built to test, and the classmate picked Version A anyway. If Version B is chosen to launch, a "see other tutors" link should be added.                                                                                                                                                           |
+
+### Checks after the change
+
+- Rule tests: 21 passed. Browser tests: 27 passed in a local run on 2026-12-08, including new ones for the subject requirement, the subject filter, the "Your choice" line, the cleared message, the session note, and older saved bookings with no subject still showing.
+- Publish check: passed on 2026-12-08 (run #15, commit 8abd611), then the site was published.
+- Saved bookings from before the change still load; one made without a subject shows without one.
+
+### Retry by the same classmate
+
+Waiting. The retry request for the same classmate is prepared but not answered yet. Their reply will be added here as they send it, with the date. Until then the changes above are not yet retried.
+
+### What each teammate built and checked, and what still needs work
+
+- Jishnu built and checked the changes above; see Build A/B for the full table.
+- Rajveer: assigned, not done (keyboard check, phone check, code and design review, review of issue #5, confirming the plan).
+- Still needs work: calendar dates, the phone layout for Confirm, a link to other tutors in Version B, the retry, and Rajveer's checks.
