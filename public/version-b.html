@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Demo of a peer tutoring service. Version B: answer two questions, get a matched tutor with price and open times, then book one session."
+    />
+    <title>Peer tutoring demo — Version B: match first</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="version-b.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="demo-notice" aria-label="Demo information">
+      <strong>Demo only.</strong> The tutors, prices and times are made up.
+      Nothing is sent and nothing is paid. Your demo bookings stay in this
+      browser.
+    </aside>
+    <header class="site-header wrap">
+      <p class="site-name">Peer tutoring demo</p>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Version A</a></li>
+          <li><a href="version-b.html" aria-current="page">Version B</a></li>
+          <li>
+            <a href="#my-bookings"
+              >My demo bookings <span id="bookings-count">0</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap">
+      <h1 tabindex="-1">Book one tutoring session</h1>
+      <p class="lead">
+        Version B: match first. Answer two questions and the demo suggests one
+        tutor, with that tutor's price and open times.
+      </p>
+
+      <noscript>
+        <p class="notice">
+          This demo needs JavaScript to match a tutor and save a booking.
+        </p>
+      </noscript>
+
+      <form id="match-form" novalidate>
+        <h2>Step 1: tell us what you need</h2>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Choose a subject</option>
+          </select>
+          <p id="subject-error" class="field-error" role="alert" hidden>
+            Choose a subject first.
+          </p>
+        </div>
+        <fieldset>
+          <legend>Days that work for you</legend>
+          <div id="day-options" class="slot-options"></div>
+        </fieldset>
+        <button type="submit" class="primary-button">Find my tutor</button>
+      </form>
+
+      <section id="match-result" aria-labelledby="match-heading" hidden>
+        <h2 id="match-heading" tabindex="-1">Step 2: your match</h2>
+        <p id="match-text"></p>
+        <form id="slot-form" novalidate>
+          <fieldset>
+            <legend>Open times</legend>
+            <div id="slot-options" class="slot-options"></div>
+          </fieldset>
+          <p id="choice-error" class="field-error" role="alert" hidden></p>
+          <button type="submit" class="primary-button">
+            Confirm demo booking
+          </button>
+        </form>
+      </section>
+
+      <div
+        id="confirm-message"
+        class="notice"
+        role="status"
+        aria-live="polite"
+        tabindex="-1"
+        hidden
+      >
+        <p id="confirm-text"></p>
+        <p><a href="#my-bookings">Go to my demo bookings</a></p>
+      </div>
+
+      <section id="my-bookings" aria-labelledby="bookings-heading">
+        <h2 id="bookings-heading">My demo bookings</h2>
+        <p id="bookings-empty">No demo bookings yet.</p>
+        <ul id="bookings-list" class="booking-list"></ul>
+        <p
+          id="bookings-status"
+          class="status-line"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>
+        Group project for IS117. Made-up demo data. Tutors are not real people.
+      </p>
+    </footer>
+  </body>
+</html>

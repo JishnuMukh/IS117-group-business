@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Demo of a peer tutoring service. Version A: see every tutor, price and open time together, then book one session."
+    />
+    <title>Peer tutoring demo — Version A: browse first</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="version-a.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="demo-notice" aria-label="Demo information">
+      <strong>Demo only.</strong> The tutors, prices and times are made up.
+      Nothing is sent and nothing is paid. Your demo bookings stay in this
+      browser.
+    </aside>
+    <header class="site-header wrap">
+      <p class="site-name">Peer tutoring demo</p>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Version A</a></li>
+          <li><a href="version-b.html">Version B</a></li>
+          <li>
+            <a href="#my-bookings"
+              >My demo bookings <span id="bookings-count">0</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap">
+      <h1 tabindex="-1">Book one tutoring session</h1>
+      <p class="lead">
+        Version A: browse first. Every tutor shows the price and open times
+        right here. Pick a time, then confirm.
+      </p>
+
+      <noscript>
+        <p class="notice">
+          This demo needs JavaScript to list tutors and save a booking.
+        </p>
+      </noscript>
+
+      <form id="booking-form" novalidate>
+        <h2>Tutors, prices and open times</h2>
+        <ul id="tutor-list" class="tutor-list"></ul>
+
+        <p id="choice-summary" class="choice-summary" aria-live="polite">
+          You have not chosen a time yet.
+        </p>
+        <p id="choice-error" class="field-error" role="alert" hidden></p>
+        <button type="submit" class="primary-button">
+          Confirm demo booking
+        </button>
+
+        <div
+          id="confirm-message"
+          class="notice"
+          role="status"
+          aria-live="polite"
+          hidden
+        >
+          <p id="confirm-text"></p>
+          <p><a href="#my-bookings">Go to my demo bookings</a></p>
+        </div>
+      </form>
+
+      <section id="my-bookings" aria-labelledby="bookings-heading">
+        <h2 id="bookings-heading">My demo bookings</h2>
+        <p id="bookings-empty">No demo bookings yet.</p>
+        <ul id="bookings-list" class="booking-list"></ul>
+        <p
+          id="bookings-status"
+          class="status-line"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>
+        Group project for IS117. Made-up demo data. Tutors are not real people.
+      </p>
+    </footer>
+  </body>
+</html>
