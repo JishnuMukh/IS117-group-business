@@ -7,11 +7,12 @@ import {
   saveBookings,
 } from "./booking.js";
 
-// "Ava, Tue 4:00 PM, $18"
-export const describeChoice = (tutorId, slotId) => {
+// "Ava (Calculus I), Tue 4:00 PM, $18"
+export const describeChoice = (tutorId, slotId, subject = "") => {
   const tutor = findTutor(tutorId);
   const slot = findSlot(tutorId, slotId);
-  return `${tutor.name}, ${slot.label}, ${formatPrice(tutor.price)}`;
+  const who = subject ? `${tutor.name} (${subject})` : tutor.name;
+  return `${who}, ${slot.label}, ${formatPrice(tutor.price)}`;
 };
 
 // One radio per open time. The value holds both ids so a single group
@@ -48,7 +49,7 @@ export const createBookingsPanel = ({ list, empty, status, count }) => {
     bookings.forEach((booking) => {
       const item = document.createElement("li");
       const text = document.createElement("span");
-      text.textContent = `${booking.reference} · ${describeChoice(booking.tutorId, booking.slotId)}`;
+      text.textContent = `${booking.reference} · ${describeChoice(booking.tutorId, booking.slotId, booking.subject)}`;
       const cancel = document.createElement("button");
       cancel.type = "button";
       cancel.className = "text-button";
@@ -86,6 +87,9 @@ export const createBookingsPanel = ({ list, empty, status, count }) => {
       const saved = saveBookings(window.localStorage, bookings);
       render();
       return saved;
+    },
+    clearStatus() {
+      status.textContent = "";
     },
     onChange(listener) {
       listeners.push(listener);

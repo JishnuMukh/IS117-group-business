@@ -61,6 +61,8 @@ export const preferences = [
   { value: "weekend", label: "Weekends" },
 ];
 
+export const sessionNote = "50-minute session, online or on campus";
+
 export const formatPrice = (price) => `$${price}`;
 
 export const allSubjects = () =>
@@ -80,7 +82,9 @@ const isValidBooking = (booking) =>
   /^TUT-[A-Z0-9]{6}$/.test(booking.reference) &&
   typeof booking.tutorId === "string" &&
   typeof booking.slotId === "string" &&
-  Boolean(findSlot(booking.tutorId, booking.slotId));
+  Boolean(findSlot(booking.tutorId, booking.slotId)) &&
+  (booking.subject === undefined ||
+    findTutor(booking.tutorId).subjects.includes(booking.subject));
 
 export const loadBookings = (storage) => {
   try {
@@ -122,17 +126,34 @@ const makeReference = (random) => {
   return `TUT-${code}`;
 };
 
-// Returns { ok: true, booking, bookings } or { ok: false, error }.
+// Returns { ok: true, booking, bookings } or { ok: false, error, field }.
+// A tutor who teaches several subjects needs the subject chosen first.
 export const createBooking = (
   bookings,
   tutorId,
   slotId,
-  { random = Math.random, now = () => new Date() } = {},
+  { subject = "", random = Math.random, now = () => new Date() } = {},
 ) => {
   const tutor = findTutor(tutorId);
   const slot = findSlot(tutorId, slotId);
   if (!tutor || !slot) {
     return { ok: false, error: "Choose a time before confirming." };
+  }
+  const chosen =
+    subject || (tutor.subjects.length === 1 ? tutor.subjects[0] : "");
+  if (!chosen) {
+    return {
+      ok: false,
+      field: "subject",
+      error: `Choose a subject for ${tutor.name} before confirming.`,
+    };
+  }
+  if (!tutor.subjects.includes(chosen)) {
+    return {
+      ok: false,
+      field: "subject",
+      error: `${tutor.name} does not teach ${chosen}. Choose another subject.`,
+    };
   }
   if (bookings.some((booking) => booking.slotId === slotId)) {
     return {
@@ -144,6 +165,7 @@ export const createBooking = (
     reference: makeReference(random),
     tutorId,
     slotId,
+    subject: chosen,
     price: tutor.price,
     confirmedAt: now().toISOString(),
   };

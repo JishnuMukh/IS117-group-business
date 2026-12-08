@@ -6,6 +6,7 @@ import {
   formatPrice,
   matchTutor,
   preferences,
+  sessionNote,
 } from "./booking.js";
 import {
   createBookingsPanel,
@@ -23,6 +24,7 @@ const resultText = document.querySelector("#match-text");
 const slotForm = document.querySelector("#slot-form");
 const slotOptions = document.querySelector("#slot-options");
 const choiceError = document.querySelector("#choice-error");
+const choiceSummary = document.querySelector("#choice-summary");
 const confirmMessage = document.querySelector("#confirm-message");
 const confirmText = document.querySelector("#confirm-text");
 
@@ -63,7 +65,8 @@ const showMatch = () => {
   slotOptions.replaceChildren();
   choiceError.hidden = true;
   confirmMessage.hidden = true;
-  current = match;
+  current = match && { ...match, subject };
+  choiceSummary.textContent = "You have not chosen a time yet.";
   result.hidden = false;
   if (!match) {
     const label = preferences
@@ -74,7 +77,7 @@ const showMatch = () => {
     return;
   }
   const { tutor } = match;
-  resultText.textContent = `Your match for ${subject} is ${tutor.name}, ${formatPrice(tutor.price)} per session. ${tutor.name} also helps with ${tutor.subjects.filter((item) => item !== subject).join(", ") || "no other subjects"}.`;
+  resultText.textContent = `Your match for ${subject} is ${tutor.name}, ${formatPrice(tutor.price)} per session. ${tutor.name} also helps with ${tutor.subjects.filter((item) => item !== subject).join(", ") || "no other subjects"}. ${sessionNote}.`;
   match.slots.forEach((slot) =>
     slotOptions.append(createSlotOption(tutor, slot)),
   );
@@ -89,6 +92,7 @@ matchForm.addEventListener("submit", (event) => {
     subjectSelect.focus();
     return;
   }
+  panel.clearStatus();
   showMatch();
   document.querySelector("#match-heading").focus();
 });
@@ -100,6 +104,10 @@ matchForm.addEventListener("change", () => {
 
 slotForm.addEventListener("change", () => {
   choiceError.hidden = true;
+  const choice = readChoice(slotForm);
+  choiceSummary.textContent = choice
+    ? `Your choice: ${describeChoice(choice.tutorId, choice.slotId, current.subject)} per session.`
+    : "You have not chosen a time yet.";
 });
 
 slotForm.addEventListener("submit", (event) => {
@@ -111,14 +119,21 @@ slotForm.addEventListener("submit", (event) => {
     slotForm.querySelector('input[name="slot"]')?.focus();
     return;
   }
-  const booking = createBooking(panel.bookings, choice.tutorId, choice.slotId);
+  const booking = createBooking(panel.bookings, choice.tutorId, choice.slotId, {
+    subject: current.subject,
+  });
   if (!booking.ok) {
     choiceError.textContent = booking.error;
     choiceError.hidden = false;
     return;
   }
+  panel.clearStatus();
   const saved = panel.replace(booking.bookings);
-  const description = describeChoice(choice.tutorId, choice.slotId);
+  const description = describeChoice(
+    choice.tutorId,
+    choice.slotId,
+    booking.booking.subject,
+  );
   confirmText.textContent = saved
     ? `Demo booking confirmed: ${description}. Reference ${booking.booking.reference}. It is saved in this browser and listed under My demo bookings.`
     : `Demo booking confirmed: ${description}. Reference ${booking.booking.reference}. This browser would not save it, so it will be gone after a reload.`;
