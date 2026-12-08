@@ -11,6 +11,9 @@ export const chooseAvaTuesday = async (page, route) => {
   await page.goto(route);
   if (route === "/") {
     await page
+      .getByLabel("Subject for your session")
+      .selectOption("Statistics");
+    await page
       .getByRole("group", { name: "Open times for Ava" })
       .getByLabel("Tue 4:00 PM")
       .check();

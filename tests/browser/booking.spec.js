@@ -8,7 +8,7 @@ for (const [version, route] of versions) {
     await chooseAvaTuesday(page, route);
     await confirmButton(page).click();
     await expect(page.locator("#confirm-text")).toContainText(
-      "Demo booking confirmed: Ava, Tue 4:00 PM, $18",
+      "Demo booking confirmed: Ava (Statistics), Tue 4:00 PM, $18",
     );
     const text = await page.locator("#confirm-text").innerText();
     const reference = text.match(/TUT-[A-Z0-9]{6}/)[0];
@@ -18,7 +18,7 @@ for (const [version, route] of versions) {
     await page.reload();
     await expect(page.locator("#bookings-list")).toContainText(reference);
     await expect(page.locator("#bookings-list")).toContainText(
-      "Ava, Tue 4:00 PM, $18",
+      "Ava (Statistics), Tue 4:00 PM, $18",
     );
     await expect(page.locator("#bookings-count")).toHaveText("1");
   });
@@ -139,7 +139,7 @@ test("a booking made in one version shows up in the other", async ({
   await page.goto("/version-b.html");
   await expect(page.locator("#bookings-count")).toHaveText("1");
   await expect(page.locator("#bookings-list")).toContainText(
-    "Ava, Tue 4:00 PM",
+    "Ava (Statistics), Tue 4:00 PM",
   );
 });
 
@@ -151,4 +151,113 @@ test("a damaged saved booking does not break the page", async ({ page }) => {
   await page.reload();
   await expect(page.locator("#bookings-count")).toHaveText("0");
   await expect(page.locator(".tutor-card")).toHaveCount(5);
+});
+
+test("Version A: a booking needs a subject, and the error says so", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .getByRole("group", { name: "Open times for Ava" })
+    .getByLabel("Tue 4:00 PM")
+    .check();
+  await expect(page.locator("#choice-summary")).toContainText(
+    "Choose a subject above to finish.",
+  );
+  await confirmButton(page).click();
+  await expect(page.locator("#choice-error")).toHaveText(
+    "Choose a subject for Ava before confirming.",
+  );
+  await expect(page.getByLabel("Subject for your session")).toBeFocused();
+  await expect(page.locator("#bookings-count")).toHaveText("0");
+  await page.getByLabel("Subject for your session").selectOption("Calculus I");
+  await expect(page.locator("#choice-summary")).toHaveText(
+    "Your choice: Ava (Calculus I), Tue 4:00 PM, $18 per session.",
+  );
+  await confirmButton(page).click();
+  await expect(page.locator("#bookings-list")).toContainText(
+    "Ava (Calculus I), Tue 4:00 PM, $18",
+  );
+});
+
+test("Version A: choosing a subject shows only tutors who teach it and keeps the chosen time", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .getByRole("group", { name: "Open times for Ava" })
+    .getByLabel("Tue 4:00 PM")
+    .check();
+  await page.getByLabel("Subject for your session").selectOption("Calculus I");
+  await expect(page.locator(".tutor-card")).toHaveCount(2);
+  await expect(page.locator(".tutor-card h3")).toHaveText(["Ava", "Dev"]);
+  await expect(
+    page
+      .getByRole("group", { name: "Open times for Ava" })
+      .getByLabel("Tue 4:00 PM"),
+  ).toBeChecked();
+  await page.getByLabel("Subject for your session").selectOption("Chemistry");
+  await expect(page.locator(".tutor-card h3")).toHaveText(["Chloe"]);
+  await expect(page.locator("#choice-summary")).toHaveText(
+    "You have not chosen a time yet.",
+  );
+});
+
+test("both versions say how long a session is and where it happens", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(page.locator(".tutor-card").first()).toContainText(
+    "50-minute session, online or on campus.",
+  );
+  await page.goto("/version-b.html");
+  await page.getByLabel("Subject").selectOption("Calculus I");
+  await page.getByRole("button", { name: "Find my tutor" }).click();
+  await expect(page.locator("#match-text")).toContainText(
+    "50-minute session, online or on campus.",
+  );
+});
+
+test("Version B: the choice is summarized, the booking shows its subject and an old cancel message goes away", async ({
+  page,
+}) => {
+  await page.goto("/version-b.html");
+  await page.getByLabel("Subject").selectOption("Calculus I");
+  await page.getByRole("button", { name: "Find my tutor" }).click();
+  await expect(page.locator("#choice-summary")).toHaveText(
+    "You have not chosen a time yet.",
+  );
+  await page.getByLabel("Tue 4:00 PM").check();
+  await expect(page.locator("#choice-summary")).toHaveText(
+    "Your choice: Ava (Calculus I), Tue 4:00 PM, $18 per session.",
+  );
+  await confirmButton(page).click();
+  await page.getByRole("button", { name: /Cancel booking TUT-/ }).click();
+  await expect(page.locator("#bookings-status")).toContainText("Cancelled");
+  await page.getByRole("button", { name: "Find my tutor" }).click();
+  await expect(page.locator("#bookings-status")).toHaveText("");
+  await page.getByLabel("Thu 6:00 PM").check();
+  await confirmButton(page).click();
+  await expect(page.locator("#bookings-status")).toHaveText("");
+  await expect(page.locator("#bookings-list")).toContainText(
+    "Ava (Calculus I), Thu 6:00 PM, $18",
+  );
+});
+
+test("a booking saved before subjects were stored still shows up", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.evaluate(() =>
+    localStorage.setItem(
+      "peerTutoringDemoBookings",
+      JSON.stringify([
+        { reference: "TUT-ABC234", tutorId: "ava", slotId: "ava-tue-4pm" },
+      ]),
+    ),
+  );
+  await page.reload();
+  await expect(page.locator("#bookings-list")).toContainText(
+    "TUT-ABC234 · Ava, Tue 4:00 PM, $18",
+  );
 });

@@ -24,13 +24,18 @@ for (const [version, route] of versions) {
     await expect(page.getByRole("link", { name: /skip/i })).toBeFocused();
     await page.keyboard.press("Enter");
     if (route === "/") {
+      await page.getByLabel("Subject for your session").focus();
+      await page.keyboard.press("ArrowDown");
+      await expect(page.getByLabel("Subject for your session")).toHaveValue(
+        "Biology",
+      );
       await page
-        .getByRole("group", { name: "Open times for Ben" })
-        .getByLabel("Mon 5:00 PM")
+        .getByRole("group", { name: "Open times for Chloe" })
+        .getByLabel("Wed 4:00 PM")
         .focus();
       await page.keyboard.press("Space");
       await expect(page.locator("#choice-summary")).toContainText(
-        "Ben, Mon 5:00 PM, $20",
+        "Chloe (Biology), Wed 4:00 PM, $16",
       );
     } else {
       await page.getByLabel("Subject").focus();
