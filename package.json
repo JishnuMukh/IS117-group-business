@@ -1,0 +1,37 @@
+{
+  "name": "is117-group-business",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small demo for booking one peer tutoring session.",
+  "engines": {
+    "node": "^22.16.0 || >=24.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "preview": "node server.mjs",
+    "setup:browser": "playwright install chromium",
+    "format": "prettier --write . '!package-lock.json'",
+    "format:check": "prettier --check . '!package-lock.json'",
+    "lint": "eslint . && html-validate 'public/**/*.html' && stylelint 'public/**/*.css'",
+    "test": "node --test tests/unit.test.mjs tests/server.test.mjs",
+    "test:e2e": "playwright test",
+    "check": "npm run format:check && npm run lint && npm test && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.64.1",
+    "eslint": "10.13.0",
+    "globals": "17.13.0",
+    "html-validate": "10.17.0",
+    "prettier": "3.9.10",
+    "stylelint": "17.16.0",
+    "stylelint-config-standard": "40.0.0"
+  },
+  "stylelint": {
+    "extends": [
+      "stylelint-config-standard"
+    ]
+  }
+}
