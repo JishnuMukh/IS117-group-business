@@ -361,3 +361,9 @@ Rajveer confirmed that the agreed customer task is: a student chooses a tutor, s
 - **Rajveer Sharma (@rajveer-r-sharma):** Checked Wyzant and Varsity Tutors homepages; explained why prices and available times should be visible before booking; preferred Version A because tutor details, prices and slots are easier to access. Personally checked both versions using the keyboard and at a narrow width, confirmed the same booking reference and price after reload, and tried confirming without a time. He reported an error and no added booking in that missing-time check. These are his reported checks, not an independent code review or an outside-team usability session.
 - **Jishnu Mukherjee (@JishnuMukh):** Built both booking versions, shared booking rules, saved-booking functionality, automated tests and publishing checks with AI assistance. The earlier team record describes his outside-classmate feedback and improvement round.
 - **Assistance and limits:** Codex helped Rajveer document his research and checks and explained a booking validation rule. Rajveer's independent code/demo-data review and outstanding reviewer follow-ups remain pending. This summary consolidates the existing record and chat observations; it does not claim new testing.
+
+### Rajveer’s real-phone check
+
+Rajveer confirmed checking both Version A and Version B on a real phone. The text was readable, the booking controls were usable, and nothing was cut off. This is his reported observation, separate from automated phone-width checks. It supersedes the earlier real-phone-check-pending entries; it does not claim a new timed test or an independent code review.
+
+Still outstanding: independent code/demo-data review, confirmation of the remaining task assignments, and source-feedback replies/retries.
