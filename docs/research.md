@@ -367,3 +367,15 @@ Rajveer confirmed that the agreed customer task is: a student chooses a tutor, s
 Rajveer confirmed checking both Version A and Version B on a real phone. The text was readable, the booking controls were usable, and nothing was cut off. This is his reported observation, separate from automated phone-width checks. It supersedes the earlier real-phone-check-pending entries; it does not claim a new timed test or an independent code review.
 
 Still outstanding: independent code/demo-data review, confirmation of the remaining task assignments, and source-feedback replies/retries.
+
+### Contribution confirmation, guided rule review and source retry
+
+Rajveer reported confirming each person’s contributions with Jishnu. This confirms their contribution discussion; it does not establish that every future task assignment or reviewer role has been agreed.
+
+Rajveer tried finding a tutor in Version B without selecting a subject and saw the request to choose a subject first. He explained that selecting a subject lets the site more accurately find a tutor matching what the student needs help with. After viewing the subject validation in `public/version-b.js` and the subject filter in `public/booking.js`, he correctly said that a tutor teaching only Chemistry and Biology should not appear for Calculus I. This was a guided review of these rules, not an independent review of the entire codebase.
+
+For the demo-data check, Rajveer read the notice: “Demo only. The tutors, prices and times are made up. Nothing is sent and nothing is paid. Your demo bookings stay in this browser.” This checks that the site clearly labels fictional data, payment limits and browser storage. It does not claim verification of real tutor credentials or prices.
+
+For [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5), Rajveer confirmed that the revised homepage description matches what he saw: a chat asks what help is needed, visitors are directed to contact the team about pricing and availability, and no prices or open time slots are shown. This retry covers those homepage statements only; it does not establish what other pages show or that registration is required. The decision is to keep that limited wording and retain subject fit alongside price/time visibility as something to test.
+
+The earlier pending source-review, contribution-discussion and demo-label-check entries are superseded by this follow-up. The guided code review is recorded at its actual scope. Jishnu’s retry for issue #2 remains pending while he is unavailable. The outside-classmate review and retry still need a clear reviewer attribution and feedback link. No Canvas submission is claimed here.
