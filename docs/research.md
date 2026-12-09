@@ -343,3 +343,11 @@ This update supersedes the earlier pending keyboard and narrow-screen checks for
 - **Assistant checks on commit 0486baf:** formatting and lint passed; all 21 rule/server tests passed. All 27 browser tests were blocked at browser launch, so no passing local browser-suite result is claimed for this run.
 
 Still pending for Rajveer: independent code/demo-data review, personal source review in issue #5, explicit confirmation of the full Plan, and any outstanding feedback replies/retries. These checks do not replace the required outside-team reviewer.
+
+### Rajveer's Varsity Tutors source follow-up — December 9, 2026
+
+Source: [Varsity Tutors homepage](https://www.varsitytutors.com/), checked personally by Rajveer on December 9. Asked whether the homepage showed prices and available times directly, he reported that it asks visitors to contact someone first. This is a limited homepage observation, not a check of every page or the contact process.
+
+Rajveer said this supports showing the information directly in Version A because it is easier to access. That is his design rationale, not proof of customer preference. Keep subject and tutor information alongside prices and times, and keep the assumption testable.
+
+This completes the personal source observation previously marked pending for [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5). Feedback revision and retry remain open; Jishnu should review this clarification and link any resulting change.
