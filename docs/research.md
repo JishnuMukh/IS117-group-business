@@ -330,3 +330,34 @@ What this shows, in my words:
 - Jishnu built and checked the changes above; see Build A/B for the full table.
 - Rajveer: assigned, not done (keyboard check, phone check, code and design review, review of issue #5, confirming the plan).
 - Still needs work: calendar dates, the phone layout for Confirm, a choice of online or on campus, a link to other tutors in Version B, and Rajveer's checks.
+
+## Rajveer's follow-up checks — December 9, 2026
+
+This update supersedes the earlier pending keyboard and narrow-screen checks for Rajveer. These are learner-reported observations, separate from automated checks and the outside classmate's review.
+
+- **Keyboard, both versions:** Rajveer confirmed he could complete a demo booking using the keyboard and see the focused control.
+- **Reload, both versions:** Rajveer confirmed the saved booking retained the same reference and price after reloading. Exact reference values were not collected in this chat.
+- **Narrow-screen layout, both versions:** Rajveer confirmed the content was readable and booking controls reachable without cut-off content or sideways scrolling. Whether he used a phone or narrowed desktop window was not specified.
+- **Personal choice:** Version A. Rajveer explained: “I can directly see the time slots and prices and tutor information. The information is easier to access.” This records his preference, not a new team-wide decision.
+- **Assisted code discussion:** after the assistant explained that the booking rule rejects an already-booked time, Rajveer said it avoids the hassle of unbooking and accidental payment. The assistant clarified that this prevents double-booking and rearrangement; the demo never takes payments. This is a guided explanation of one rule, not a completed independent code review.
+- **Assistant checks on commit 0486baf:** formatting and lint passed; all 21 rule/server tests passed. All 27 browser tests were blocked at browser launch, so no passing local browser-suite result is claimed for this run.
+
+Still pending for Rajveer: independent code/demo-data review, personal source review in issue #5, explicit confirmation of the full Plan, and any outstanding feedback replies/retries. These checks do not replace the required outside-team reviewer.
+
+### Rajveer's Varsity Tutors source follow-up — December 9, 2026
+
+Source: [Varsity Tutors homepage](https://www.varsitytutors.com/), checked personally by Rajveer on December 9. Asked whether the homepage showed prices and available times directly, he reported that it asks visitors to contact someone first. This is a limited homepage observation, not a check of every page or the contact process.
+
+Rajveer said this supports showing the information directly in Version A because it is easier to access. That is his design rationale, not proof of customer preference. Keep subject and tutor information alongside prices and times, and keep the assumption testable.
+
+This completes the personal source observation previously marked pending for [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5). Feedback revision and retry remain open; Jishnu should review this clarification and link any resulting change.
+
+### Customer-task confirmation — December 9, 2026
+
+Rajveer confirmed that the agreed customer task is: a student chooses a tutor, subject and time, confirms a demo booking, and finds it after reloading. This confirms the workflow described in the Plan; it does not establish review of every implementation detail or task assignment. His independent code/demo-data review remains pending.
+
+### Contribution summary for the final demo — December 9, 2026
+
+- **Rajveer Sharma (@rajveer-r-sharma):** Checked Wyzant and Varsity Tutors homepages; explained why prices and available times should be visible before booking; preferred Version A because tutor details, prices and slots are easier to access. Personally checked both versions using the keyboard and at a narrow width, confirmed the same booking reference and price after reload, and tried confirming without a time. He reported an error and no added booking in that missing-time check. These are his reported checks, not an independent code review or an outside-team usability session.
+- **Jishnu Mukherjee (@JishnuMukh):** Built both booking versions, shared booking rules, saved-booking functionality, automated tests and publishing checks with AI assistance. The earlier team record describes his outside-classmate feedback and improvement round.
+- **Assistance and limits:** Codex helped Rajveer document his research and checks and explained a booking validation rule. Rajveer's independent code/demo-data review and outstanding reviewer follow-ups remain pending. This summary consolidates the existing record and chat observations; it does not claim new testing.
