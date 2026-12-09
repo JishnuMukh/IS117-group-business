@@ -351,3 +351,7 @@ Source: [Varsity Tutors homepage](https://www.varsitytutors.com/), checked perso
 Rajveer said this supports showing the information directly in Version A because it is easier to access. That is his design rationale, not proof of customer preference. Keep subject and tutor information alongside prices and times, and keep the assumption testable.
 
 This completes the personal source observation previously marked pending for [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5). Feedback revision and retry remain open; Jishnu should review this clarification and link any resulting change.
+
+### Customer-task confirmation — December 9, 2026
+
+Rajveer confirmed that the agreed customer task is: a student chooses a tutor, subject and time, confirms a demo booking, and finds it after reloading. This confirms the workflow described in the Plan; it does not establish review of every implementation detail or task assignment. His independent code/demo-data review remains pending.
