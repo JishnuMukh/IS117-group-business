@@ -330,3 +330,16 @@ What this shows, in my words:
 - Jishnu built and checked the changes above; see Build A/B for the full table.
 - Rajveer: assigned, not done (keyboard check, phone check, code and design review, review of issue #5, confirming the plan).
 - Still needs work: calendar dates, the phone layout for Confirm, a choice of online or on campus, a link to other tutors in Version B, and Rajveer's checks.
+
+## Rajveer's follow-up checks — December 9, 2026
+
+This update supersedes the earlier pending keyboard and narrow-screen checks for Rajveer. These are learner-reported observations, separate from automated checks and the outside classmate's review.
+
+- **Keyboard, both versions:** Rajveer confirmed he could complete a demo booking using the keyboard and see the focused control.
+- **Reload, both versions:** Rajveer confirmed the saved booking retained the same reference and price after reloading. Exact reference values were not collected in this chat.
+- **Narrow-screen layout, both versions:** Rajveer confirmed the content was readable and booking controls reachable without cut-off content or sideways scrolling. Whether he used a phone or narrowed desktop window was not specified.
+- **Personal choice:** Version A. Rajveer explained: “I can directly see the time slots and prices and tutor information. The information is easier to access.” This records his preference, not a new team-wide decision.
+- **Assisted code discussion:** after the assistant explained that the booking rule rejects an already-booked time, Rajveer said it avoids the hassle of unbooking and accidental payment. The assistant clarified that this prevents double-booking and rearrangement; the demo never takes payments. This is a guided explanation of one rule, not a completed independent code review.
+- **Assistant checks on commit 0486baf:** formatting and lint passed; all 21 rule/server tests passed. All 27 browser tests were blocked at browser launch, so no passing local browser-suite result is claimed for this run.
+
+Still pending for Rajveer: independent code/demo-data review, personal source review in issue #5, explicit confirmation of the full Plan, and any outstanding feedback replies/retries. These checks do not replace the required outside-team reviewer.
