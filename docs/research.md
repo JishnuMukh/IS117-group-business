@@ -114,7 +114,7 @@ The two team members reviewed the research sources. Later Plan/Build/Improve sec
 
 ## Open items
 
-- A retry on issue #2, reported on the issue after Jishnu's 2026-12-09 response, and clear attribution/linking of the outside reviewer’s feedback.
+- Rajveer’s requested retry on issue #2, reported on the issue after Jishnu's 2026-12-09 response, and clear attribution/linking of the outside reviewer’s feedback.
 - Complete the remaining issue #2 review loop before closing it. Issue #5 already records the response, revision and confirmed retry.
 
 ## Plan
@@ -266,6 +266,16 @@ Issue #2 response (from Jishnu, posted on the issue on 2026-12-09): investigate.
 
 ## Improve
 
+### Submission links and evidence
+
+- **Chosen version:** [Version A — browse first](https://jishnumukh.github.io/IS117-group-business/). The reported outside reviewer preferred seeing prices and times together, with the added subject filter. This is one reviewer’s preference, not a general customer finding.
+- **Comparison:** [Version B — match first](https://jishnumukh.github.io/IS117-group-business/version-b.html).
+- **Repository and setup:** [Repository](https://github.com/JishnuMukh/IS117-group-business) and [setup instructions](../README.md#run-it).
+- **Feedback → change → retry:** [First try](#outside-student), [decisions and reasons](#decisions-on-each-point-they-raised), and [same-classmate retry](#retry-by-the-same-classmate). These are Jishnu’s recorded reports; the reviewer is unnamed and no outside-reviewer issue is linked yet. Neither automated tests nor the two teammates’ own checks replace that outside review.
+- **Contributions:** Jishnu Mukherjee (@JishnuMukh) built the booking versions and improvements with AI assistance. Rajveer Sharma (@rajveer-r-sharma) contributed research and reviewed the customer flow, keyboard/phone use, saved bookings, demo labels and selected validation rules. See [the contribution table](#what-each-teammate-built-and-checked) and the scoped checks below. Preserve the distinction between each person’s reported checks and checks repeated by the other teammate.
+- **Separate research follow-up:** [Jishnu’s response on issue #2](https://github.com/JishnuMukh/IS117-group-business/issues/2#issuecomment-7571091397) asks Rajveer to reread the updated record and report whether the fit/price concern is addressed. That reply is pending; issue #2 is not an outside-team Improve review.
+- **Still needed for the submission record:** link the outside classmate’s feedback, change and retry to an issue, and confirm the reviewer was outside the two-person team. Keep the reviewer unnamed until identifying information is supplied. If waiting on the reviewer, record the request and contact Professor Williams as the assignment directs; neither action is claimed here. No Canvas submission is claimed.
+
 Status: one change round is made and published (2026-12-08, run #15), and the same outside classmate retried both versions on the same day. Their reply is in the retry section below. Rajveer’s keyboard/phone checks, guided subject-rule review, demo-label check and source retry are recorded below.
 
 ### First try (feedback)
@@ -386,7 +396,7 @@ For the demo-data check, Rajveer read the notice: “Demo only. The tutors, pric
 
 For [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5), Rajveer confirmed that the revised homepage description matches what he saw: a chat asks what help is needed, visitors are directed to contact the team about pricing and availability, and no prices or open time slots are shown. This retry covers those homepage statements only; it does not establish what other pages show or that registration is required. The decision is to keep that limited wording and retain subject fit alongside price/time visibility as something to test.
 
-The earlier pending source-review, contribution-discussion and demo-label-check entries are superseded by this follow-up. The guided code review is recorded at its actual scope. Jishnu’s retry for issue #2 remains pending while he is unavailable. The outside-classmate review and retry still need a clear reviewer attribution and feedback link. No Canvas submission is claimed here.
+The earlier pending source-review, contribution-discussion and demo-label-check entries are superseded by this follow-up. The guided code review is recorded at its actual scope. Issue #2 now has Jishnu’s team response and a request for Rajveer to retry the updated record; Rajveer’s reply remains pending. The outside-classmate review and retry still need a clear reviewer attribution and feedback link. No Canvas submission is claimed here.
 
 ## Current technical verification
 
