@@ -101,6 +101,8 @@ Website observations do not establish demand, quality or pricing. The AI feature
 | Jishnu  | Created the repository and invited Rajveer; directed the research on R1 to R3 and the first draft. | Checked R1 to R3 against the live pages on 2026-12-03 and compared them with the corrected draft. Reviewed Rajveer's request in issue #2 (Wyzant homepage) on 2026-12-03 and opened issue #5 asking Rajveer to review the Varsity Tutors observation. | Agreed with Rajveer on the proposed business; accepted the correction to the R2 observation.                                                                              |
 | Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps.         | Compared those observations with the draft’s homepage claims. Opened issue #2 asking for a review of the Wyzant homepage observation. His personal source review and retry for issue #5 are complete; the issue is closed.                            | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
 
+Unverified: the checks and statements attributed to the other team member here are reported, not verified. Jishnu has not repeated or confirmed them.
+
 - Verification of the source observations: Jishnu's check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded above.
 
 ## Peer review
@@ -117,7 +119,7 @@ The two team members reviewed the research sources. Later Plan/Build/Improve sec
 
 ## Plan
 
-Status: initially written 2026-12-08 by Jishnu. The table now reflects the later completed checks and confirmed contribution discussion. A full independent code audit or agreement to every future task is not claimed. The checks are reported by Rajveer; Jishnu did not repeat them.
+Status: initially written 2026-12-08 by Jishnu. The table now reflects the later completed checks and confirmed contribution discussion. A full independent code audit or agreement to every future task is not claimed. These checks are reported and unverified; Jishnu did not repeat them.
 
 ### Customer, goal and what they see when finished
 
@@ -179,8 +181,8 @@ Jishnu drafted this owner/reviewer table. Rajveer later confirmed discussing eac
 | Design: demo tutors, prices, times and wording               | Jishnu  | Rajveer  | Built. Rajveer checked demo wording and usability; no comprehensive design/data audit is claimed                 |
 | Code: Version A, Version B, shared booking rules, saved list | Jishnu  | Rajveer  | Built. Rajveer completed a guided review of subject validation and matching, not an independent full-code review |
 | Automated tests and the publish check                        | Jishnu  | Rajveer  | Built 2026-12-08                                                                                                 |
-| Keyboard-only check of both versions                         | Rajveer | Jishnu   | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                  |
-| Phone check of both versions on a real phone                 | Rajveer | Jishnu   | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                  |
+| Keyboard-only check of both versions                         | Rajveer | Jishnu   | Reported as completed, unverified (not repeated by Jishnu); see follow-up checks                                 |
+| Phone check of both versions on a real phone                 | Rajveer | Jishnu   | Reported as completed, unverified (not repeated by Jishnu); see follow-up checks                                 |
 | Asking an outside classmate to try the task                  | Jishnu  | Rajveer  | See Build A/B                                                                                                    |
 
 ### Checks planned
@@ -222,8 +224,8 @@ Setup: Node 22 or newer, then `npm ci`, `npm run setup:browser` and `npm run che
 | Rule tests (booking, saving, matching, damaged data)                                                   | 21 passed on 2026-12-08                                                                                                             |
 | Browser tests (both versions: book, reload, cancel, keyboard, phone width, accessibility scan, errors) | 27 passed on 2026-12-08 in a local run. The accessibility scan is only a stand-in locally; the real scan runs in the publish check. |
 | Publish check (format, lint, tests, accessibility, then publish)                                       | Passed on 2026-12-08 (run #15, commit 8abd611, after the change in Improve), then the site was published to GitHub Pages            |
-| Keyboard check by a person (Rajveer)                                                                   | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                                     |
-| Phone check on a real phone (Rajveer)                                                                  | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                                     |
+| Keyboard check by a person (Rajveer)                                                                   | Reported as completed, unverified (not repeated by Jishnu); see follow-up checks                                                    |
+| Phone check on a real phone (Rajveer)                                                                  | Reported as completed, unverified (not repeated by Jishnu); see follow-up checks                                                    |
 
 ### Live check
 
@@ -258,6 +260,8 @@ Version A. It matches the research decision, it shows the price and open times o
 | Jishnu  | Both versions, the shared booking rules and saved list, the tests, the publish check              | Checked Rajveer's Wyzant observation and reviewed his issue #2 on 2026-12-03                                                                 |
 | Rajveer | Research: Wyzant check, the price-first rationale and the Position A decision (see Contributions) | Keyboard and real-phone checks complete; guided subject-rule review and demo-label check complete. No independent full-code audit is claimed |
 
+Unverified: the checks and statements attributed to the other team member here are reported, not verified. Jishnu has not repeated or confirmed them.
+
 Issue #2 response (from Jishnu, posted on the issue on 2026-12-09): investigate. Both orders of steps were built and an outside classmate tried both and chose Version A (see Outside student and Improve). Rajveer has been asked to retry, and the issue stays open until a retry is reported.
 
 ## Improve
@@ -281,7 +285,7 @@ Each "Fixed" row was retried by the classmate and held up (see the retry section
 | Expected session length and in person or online                                                     | Fixed (demo wording) | Both versions say "50-minute session, online or on campus." This is made-up demo wording like the rest of the demo data.                                                                                                                                                                                                                        |
 | Choosing online or on campus when booking (retry, minor)                                            | Saved for later      | The demo only states that sessions can be either. A real choice needs a field in the booking and a rule about which tutors offer which.                                                                                                                                                                                                         |
 | Times have no calendar dates (both)                                                                 | Saved for later      | The demo uses weekly times that repeat. Real dates need a calendar rule and more data than this demo has. It is the clearest next step.                                                                                                                                                                                                         |
-| On a phone, Confirm sits below all five cards (A)                                                   | Saved for later      | The subject choice shortens the list, but Confirm still follows the cards. Moving the confirm area needs a layout change that should be checked on a real phone, which I still need to look at on a real phone. Rajveer's phone check on 2026-12-09 reported nothing cut off or hard to use.                                                    |
+| On a phone, Confirm sits below all five cards (A)                                                   | Saved for later      | The subject choice shortens the list, but Confirm still follows the cards. Moving the confirm area needs a layout change that should be checked on a real phone, which I still need to look at on a real phone. A phone check reported on 2026-12-09 found nothing cut off or hard to use; it is unverified.                                    |
 | Only one tutor is shown (B), so Dev at $22 is hidden                                                | Not changed          | Showing one matched tutor is what Version B is built to test, and the classmate picked Version A anyway. If Version B is chosen to launch, a "see other tutors" link should be added.                                                                                                                                                           |
 
 ### Checks after the change
@@ -327,11 +331,15 @@ What this shows, in my words:
 
 ### What each teammate built and checked, and what still needs work
 
+Unverified: the checks and statements attributed to the other team member here are reported, not verified. Jishnu has not repeated or confirmed them.
+
 - Jishnu built and checked the changes above; see Build A/B for the full table.
 - Rajveer: keyboard and real-phone checks complete; guided subject-rule review and demo-label check complete; issue #5 source retry complete. Customer task and contribution discussion confirmed. Scope limits are recorded below.
 - Deferred product work: calendar dates, a choice of online or on campus, other-tutor links in B, and reconsidering Confirm placement on phones. Rajveer’s later phone check found the current controls usable; it does not mean the placement was redesigned. Outstanding feedback: issue #2 retry and outside-reviewer attribution/link.
 
 ## Rajveer's follow-up checks — December 9, 2026
+
+Unverified: this section and every section after it were written by one team member and have not been repeated or confirmed by the other. Treat the checks and statements in them as reported, not verified.
 
 This update supersedes the earlier pending keyboard and narrow-screen checks for Rajveer. These are learner-reported observations, separate from automated checks and the outside classmate's review.
 
