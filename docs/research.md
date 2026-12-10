@@ -204,6 +204,16 @@ Outside classmate, 2026-12-08 (not on the team; the same classmate who reviewed 
 
 Status: both versions are built and their automated tests pass. One outside classmate has tried both versions (2026-12-08) and their reply is recorded below. Rajveer’s completed checks and their limits are recorded below. The change made after the classmate's try, and the classmate's retry of it, are in Improve.
 
+### Build A/B submission summary
+
+**Customer task:** a student chooses a tutor, subject and available time, confirms a fictional booking, then reloads in the same browser to find the saved reference and price. Version A shows tutors, prices and times together; Version B asks for subject/day preferences before showing a match. Both reuse the demo data, booking rules and saved-booking list.
+
+**Chosen version: A.** The recorded classmate comparison preferred its visible prices and times; the later subject filter makes relevant tutors easier to find. Rajveer also preferred A because the information is easier to access. Both versions remain available. The reported completion times below are estimates from one reviewer, not measured proof that A is faster for everyone.
+
+**Evidence at this link:** [live versions and setup](#live-versions-and-repository), [check results](#check-results), [classmate comparison](#outside-student), [version choice](#version-i-would-launch-provisional), and [individual contributions](#what-each-teammate-built-and-checked).
+
+**Assistance and limits:** Jishnu built the two versions and shared functionality with AI assistance. Codex helped Rajveer with research documentation, guided rule review and technical verification. The classmate comparison is Jishnu’s existing report; the reviewer’s name and a separate feedback issue have not been supplied. No new interview, timed test or Canvas submission is claimed. Improve feedback attribution and the separate research issue #2 follow-up remain open.
+
 ### Live versions and repository
 
 - Version A, browse first: https://jishnumukh.github.io/IS117-group-business/
@@ -226,6 +236,10 @@ Setup: Node 22 or newer, then `npm ci`, `npm run setup:browser` and `npm run che
 | Publish check (format, lint, tests, accessibility, then publish)                                       | Passed on 2026-12-08 (run #15, commit 8abd611, after the change in Improve), then the site was published to GitHub Pages            |
 | Keyboard check by a person (Rajveer)                                                                   | Reported as completed, unverified (not repeated by Jishnu); see follow-up checks                                                    |
 | Phone check on a real phone (Rajveer)                                                                  | Reported as completed, unverified (not repeated by Jishnu); see follow-up checks                                                    |
+
+### Verified published build
+
+[GitHub checks and publication for commit 50e81ec](https://github.com/JishnuMukh/IS117-group-business/actions/runs/48453302507) passed: formatting, lint, 21 rule/server tests and 27 browser tests. The assistant checked the published files against that commit: both HTML pages, shared booking/UI scripts, both layout scripts and the stylesheet matched. This verifies the deployed version; it does not replace the human observations below or prove complete accessibility.
 
 ### Live check
 
@@ -255,10 +269,10 @@ Version A. It matches the research decision, it shows the price and open times o
 
 ### What each teammate built and checked
 
-| Member  | Built                                                                                             | Checked someone else's work                                                                                                                  |
-| ------- | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Jishnu  | Both versions, the shared booking rules and saved list, the tests, the publish check              | Checked Rajveer's Wyzant observation and reviewed his issue #2 on 2026-12-03                                                                 |
-| Rajveer | Research: Wyzant check, the price-first rationale and the Position A decision (see Contributions) | Keyboard and real-phone checks complete; guided subject-rule review and demo-label check complete. No independent full-code audit is claimed |
+| Member                             | Built                                                                                             | Checked someone else's work                                                                                                                  |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Jishnu Mukherjee (@JishnuMukh)     | Both versions, the shared booking rules and saved list, the tests, the publish check              | Checked Rajveer's Wyzant observation and reviewed his issue #2 on 2026-12-03                                                                 |
+| Rajveer Sharma (@rajveer-r-sharma) | Research: Wyzant check, the price-first rationale and the Position A decision (see Contributions) | Keyboard and real-phone checks complete; guided subject-rule review and demo-label check complete. No independent full-code audit is claimed |
 
 Unverified: the checks and statements attributed to the other team member here are reported, not verified. Jishnu has not repeated or confirmed them.
 
