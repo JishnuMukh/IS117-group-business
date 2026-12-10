@@ -99,25 +99,25 @@ Website observations do not establish demand, quality or pricing. The AI feature
 | Member  | Research                                                                                           | Review                                                                                                                                                                                                                                                | Decision                                                                                                                                                                  |
 | ------- | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Jishnu  | Created the repository and invited Rajveer; directed the research on R1 to R3 and the first draft. | Checked R1 to R3 against the live pages on 2026-12-03 and compared them with the corrected draft. Reviewed Rajveer's request in issue #2 (Wyzant homepage) on 2026-12-03 and opened issue #5 asking Rajveer to review the Varsity Tutors observation. | Agreed with Rajveer on the proposed business; accepted the correction to the R2 observation.                                                                              |
-| Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps.         | Compared those observations with the draft’s homepage claims. Opened issue #2 asking for a review of the Wyzant homepage observation. Reported his own Varsity Tutors check for issue #5 on 2026-12-09 (see his follow-up at the end).                | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
+| Rajveer | Checked Wyzant’s homepage on 2026-11-30 for prices, appointment times and the three steps.         | Compared those observations with the draft’s homepage claims. Opened issue #2 asking for a review of the Wyzant homepage observation. His personal source review and retry for issue #5 are complete; the issue is closed.                            | Supported showing price and times before signup to save time and reduce uncertainty; reported team agreement on Position A and the single-session customer on 2026-12-03. |
 
 - Verification of the source observations: Jishnu's check of R1 to R3 done on 2026-12-03 (see the recheck log); Rajveer checked the Wyzant homepage on 2026-11-30 for pricing, scheduling information and the three-step explanation; that limited check is recorded above.
 
 ## Peer review
 
-The two team members are reviewing each other's work. No outside classmate has reviewed the record.
+The two team members reviewed the research sources. Later Plan/Build/Improve sections report an outside classmate’s review and retry; that reviewer’s identity and feedback link still need clarification.
 
-- [Issue #2](https://github.com/JishnuMukh/IS117-group-business/issues/2): Rajveer's request for a source check of the Wyzant homepage (R1). Jishnu reviewed it on 2026-12-03 and questioned whether price and open times should come before tutor fit. Jishnu posted the team response on the issue on 2026-12-09 (investigate: both orders were built and an outside classmate tried both; see Build A/B and Improve). Rajveer's retry is pending, so the issue stays open.
-- [Issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5): Jishnu's request for a source check of the Varsity Tutors homepage (R2). Rajveer reported his own source check and retry on 2026-12-09 (see his follow-up sections at the end). An AI-assisted preliminary response was posted there on 2026-12-03 and is not counted as his review. Issue #4 was a duplicate and is closed.
+- [Issue #2](https://github.com/JishnuMukh/IS117-group-business/issues/2): Rajveer's request for a source check of the Wyzant homepage (R1). Jishnu reviewed it on 2026-12-03 and questioned whether price and open times should come before tutor fit. Jishnu posted the team response on the issue on 2026-12-09 (investigate: both orders were built and an outside classmate tried both; see Build A/B and Improve). The issue stays open until a retry is reported there.
+- [Issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5): Jishnu's request for a source check of the Varsity Tutors homepage (R2). Rajveer’s personal source check and later confirmation of the revised wording are complete; the issue is closed. The earlier AI-assisted preliminary response is distinct from his later review. Issue #4 was a duplicate and is closed.
 
 ## Open items
 
-- Rajveer's retry on issue #2: does the A/B evidence settle his question about price and times before fit?
-- Team response to each review (fix, investigate, save for later, or decline, with a reason), any resulting commit or PR linked to the issue, a request for the reviewer to retry, and the retry outcome before each issue is closed.
+- A retry on issue #2, reported on the issue after Jishnu's 2026-12-09 response, and clear attribution/linking of the outside reviewer’s feedback.
+- Complete the remaining issue #2 review loop before closing it. Issue #5 already records the response, revision and confirmed retry.
 
 ## Plan
 
-Status: written 2026-12-08 by Jishnu. Written when Rajveer had not yet confirmed the task split or the checks below. On 2026-12-09 he reported confirming the customer task and each person's contributions, and reported his own checks; those are in the follow-up sections at the end and are marked as reported by him. Nothing here claims a result that has not happened.
+Status: initially written 2026-12-08 by Jishnu. The table now reflects the later completed checks and confirmed contribution discussion. A full independent code audit or agreement to every future task is not claimed. The checks are reported by Rajveer; Jishnu did not repeat them.
 
 ### Customer, goal and what they see when finished
 
@@ -170,18 +170,18 @@ Kept small on purpose: no accounts, no payments, no real tutors, no recurring se
 
 ### Who does what
 
-Jishnu drafted the plan, so Rajveer's rows were proposals. He reported confirming the customer task on 2026-12-09, not every task assignment. The reviewer of each task is the other teammate.
+Jishnu drafted this owner/reviewer table. Rajveer later confirmed discussing each person’s contributions with him. The completed checks are recorded below; this does not establish agreement to every future assignment or claim a review beyond the documented scope.
 
-| Task                                                         | Owner   | Reviewer | Status                                                                                                              |
-| ------------------------------------------------------------ | ------- | -------- | ------------------------------------------------------------------------------------------------------------------- |
-| Research record and source checks                            | Jishnu  | Rajveer  | Done by Jishnu 2026-12-03. Rajveer reported his issue #5 check on 2026-12-09                                        |
-| Wyzant homepage check                                        | Rajveer | Jishnu   | Done 2026-11-30, reviewed 2026-12-03                                                                                |
-| Design: demo tutors, prices, times and wording               | Jishnu  | Rajveer  | Drafted. Rajveer reported reading the demo notice on 2026-12-09; a full demo-data review is not done                |
-| Code: Version A, Version B, shared booking rules, saved list | Jishnu  | Rajveer  | Built 2026-12-08. Rajveer reported a guided look at two rules on 2026-12-09; an independent code review is not done |
-| Automated tests and the publish check                        | Jishnu  | Rajveer  | Built 2026-12-08                                                                                                    |
-| Keyboard-only check of both versions                         | Rajveer | Jishnu   | Reported done by Rajveer 2026-12-09, both versions. Jishnu has not repeated it                                      |
-| Phone check of both versions on a real phone                 | Rajveer | Jishnu   | Reported done by Rajveer 2026-12-09, both versions. Jishnu has not repeated it                                      |
-| Asking an outside classmate to try the task                  | Jishnu  | Rajveer  | See Build A/B                                                                                                       |
+| Task                                                         | Owner   | Reviewer | Status                                                                                                           |
+| ------------------------------------------------------------ | ------- | -------- | ---------------------------------------------------------------------------------------------------------------- |
+| Research record and source checks                            | Jishnu  | Rajveer  | Done by Jishnu 2026-12-03. Rajveer’s source check and wording retry for issue #5 are complete                    |
+| Wyzant homepage check                                        | Rajveer | Jishnu   | Done 2026-11-30, reviewed 2026-12-03                                                                             |
+| Design: demo tutors, prices, times and wording               | Jishnu  | Rajveer  | Built. Rajveer checked demo wording and usability; no comprehensive design/data audit is claimed                 |
+| Code: Version A, Version B, shared booking rules, saved list | Jishnu  | Rajveer  | Built. Rajveer completed a guided review of subject validation and matching, not an independent full-code review |
+| Automated tests and the publish check                        | Jishnu  | Rajveer  | Built 2026-12-08                                                                                                 |
+| Keyboard-only check of both versions                         | Rajveer | Jishnu   | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                  |
+| Phone check of both versions on a real phone                 | Rajveer | Jishnu   | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                  |
+| Asking an outside classmate to try the task                  | Jishnu  | Rajveer  | See Build A/B                                                                                                    |
 
 ### Checks planned
 
@@ -200,7 +200,7 @@ Outside classmate, 2026-12-08 (not on the team; the same classmate who reviewed 
 
 ## Build A/B
 
-Status: both versions are built and their automated tests pass. One outside classmate has tried both versions (2026-12-08) and their reply is recorded below. Rajveer's keyboard and phone checks are recorded below as reported by him on 2026-12-09. His independent code review is still open. The change made after the classmate's try, and the classmate's retry of it, are in Improve.
+Status: both versions are built and their automated tests pass. One outside classmate has tried both versions (2026-12-08) and their reply is recorded below. Rajveer’s completed checks and their limits are recorded below. The change made after the classmate's try, and the classmate's retry of it, are in Improve.
 
 ### Live versions and repository
 
@@ -222,8 +222,8 @@ Setup: Node 22 or newer, then `npm ci`, `npm run setup:browser` and `npm run che
 | Rule tests (booking, saving, matching, damaged data)                                                   | 21 passed on 2026-12-08                                                                                                             |
 | Browser tests (both versions: book, reload, cancel, keyboard, phone width, accessibility scan, errors) | 27 passed on 2026-12-08 in a local run. The accessibility scan is only a stand-in locally; the real scan runs in the publish check. |
 | Publish check (format, lint, tests, accessibility, then publish)                                       | Passed on 2026-12-08 (run #15, commit 8abd611, after the change in Improve), then the site was published to GitHub Pages            |
-| Keyboard check by a person (Rajveer)                                                                   | Reported by Rajveer 2026-12-09: completed a booking with the keyboard in both versions. Not repeated by Jishnu                      |
-| Phone check on a real phone (Rajveer)                                                                  | Reported by Rajveer 2026-12-09: both versions on a real phone, readable and usable, nothing cut off. Not repeated by Jishnu         |
+| Keyboard check by a person (Rajveer)                                                                   | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                                     |
+| Phone check on a real phone (Rajveer)                                                                  | Reported by Rajveer as completed (not repeated by Jishnu); see follow-up checks                                                     |
 
 ### Live check
 
@@ -249,20 +249,20 @@ Which they would use: Version A, ideally with Version B's subject dropdown added
 
 ### Version I would launch (provisional)
 
-Version A. It matches the research decision, it shows the price and open times on arrival, and the one outside classmate who tried both picked it, with Version B's subject choice added as a filter. That is now done in Version A (see Improve). On the retry the same classmate again picked Version A, saying the subject filter gave it the focus of Version B while still showing prices and times up front. It is still one outside student's view. Rajveer also reported preferring Version A on 2026-12-09, from his own checks. His independent code review is not done, so I am recording Version A as the version to launch, not as a fully team-confirmed decision.
+Version A. It matches the research decision, it shows the price and open times on arrival, and the one outside classmate who tried both picked it, with Version B's subject choice added as a filter. That is now done in Version A (see Improve). On the retry the same classmate again picked Version A, saying the subject filter gave it the focus of Version B while still showing prices and times up front. This remains one outside student’s view. Rajveer also chose A and completed the checks recorded below. The evidence supports that preference, not a measured result for all customers.
 
 ### What each teammate built and checked
 
-| Member  | Built                                                                                             | Checked someone else's work                                                                                                                                                                                           |
-| ------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Jishnu  | Both versions, the shared booking rules and saved list, the tests, the publish check              | Checked Rajveer's Wyzant observation and reviewed his issue #2 on 2026-12-03                                                                                                                                          |
-| Rajveer | Research: Wyzant check, the price-first rationale and the Position A decision (see Contributions) | Reported by him on 2026-12-09: Varsity Tutors homepage check, keyboard and phone checks of both versions, and a guided look at two booking rules and the demo notice. Independent code and demo-data review: not done |
+| Member  | Built                                                                                             | Checked someone else's work                                                                                                                  |
+| ------- | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Jishnu  | Both versions, the shared booking rules and saved list, the tests, the publish check              | Checked Rajveer's Wyzant observation and reviewed his issue #2 on 2026-12-03                                                                 |
+| Rajveer | Research: Wyzant check, the price-first rationale and the Position A decision (see Contributions) | Keyboard and real-phone checks complete; guided subject-rule review and demo-label check complete. No independent full-code audit is claimed |
 
-Issue #2 response (from Jishnu, posted on the issue on 2026-12-09): investigate. Both orders of steps were built and an outside classmate tried both and chose Version A (see Outside student and Improve). Rajveer has been asked to retry, and the issue stays open until he does.
+Issue #2 response (from Jishnu, posted on the issue on 2026-12-09): investigate. Both orders of steps were built and an outside classmate tried both and chose Version A (see Outside student and Improve). Rajveer has been asked to retry, and the issue stays open until a retry is reported.
 
 ## Improve
 
-Status: one change round is made and published (2026-12-08, run #15), and the same outside classmate retried both versions on the same day. Their reply is in the retry section below. Rajveer's own checks are recorded in the follow-up sections at the end as reported by him. His independent code review is not done.
+Status: one change round is made and published (2026-12-08, run #15), and the same outside classmate retried both versions on the same day. Their reply is in the retry section below. Rajveer’s keyboard/phone checks, guided subject-rule review, demo-label check and source retry are recorded below.
 
 ### First try (feedback)
 
@@ -328,8 +328,8 @@ What this shows, in my words:
 ### What each teammate built and checked, and what still needs work
 
 - Jishnu built and checked the changes above; see Build A/B for the full table.
-- Rajveer: keyboard check, phone check, issue #5 check and customer-task confirmation reported by him on 2026-12-09 (see the follow-up sections at the end). Not done: independent code and demo-data review, and the retry on issue #2.
-- Still needs work: calendar dates, the phone layout for Confirm, a choice of online or on campus, a link to other tutors in Version B, and Rajveer's independent code review.
+- Rajveer: keyboard and real-phone checks complete; guided subject-rule review and demo-label check complete; issue #5 source retry complete. Customer task and contribution discussion confirmed. Scope limits are recorded below.
+- Deferred product work: calendar dates, a choice of online or on campus, other-tutor links in B, and reconsidering Confirm placement on phones. Rajveer’s later phone check found the current controls usable; it does not mean the placement was redesigned. Outstanding feedback: issue #2 retry and outside-reviewer attribution/link.
 
 ## Rajveer's follow-up checks — December 9, 2026
 
@@ -342,7 +342,7 @@ This update supersedes the earlier pending keyboard and narrow-screen checks for
 - **Assisted code discussion:** after the assistant explained that the booking rule rejects an already-booked time, Rajveer said it avoids the hassle of unbooking and accidental payment. The assistant clarified that this prevents double-booking and rearrangement; the demo never takes payments. This is a guided explanation of one rule, not a completed independent code review.
 - **Assistant checks on commit 0486baf:** formatting and lint passed; all 21 rule/server tests passed. All 27 browser tests were blocked at browser launch, so no passing local browser-suite result is claimed for this run.
 
-Still pending for Rajveer: independent code/demo-data review, personal source review in issue #5, explicit confirmation of the full Plan, and any outstanding feedback replies/retries. These checks do not replace the required outside-team reviewer.
+Later follow-ups below record the guided subject-rule review, demo-label check, completed issue #5 retry, and confirmation of the customer task and contribution discussion. These checks do not claim an independent full-code audit or replace the outside-team reviewer. Issue #2 and outside-reviewer attribution remain open.
 
 ### Rajveer's Varsity Tutors source follow-up — December 9, 2026
 
@@ -350,23 +350,23 @@ Source: [Varsity Tutors homepage](https://www.varsitytutors.com/), checked perso
 
 Rajveer said this supports showing the information directly in Version A because it is easier to access. That is his design rationale, not proof of customer preference. Keep subject and tutor information alongside prices and times, and keep the assumption testable.
 
-This completes the personal source observation previously marked pending for [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5). Feedback revision and retry remain open; Jishnu should review this clarification and link any resulting change.
+This completes the personal source observation previously marked pending for [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5). The later source-description retry is recorded in PR #8 and issue #5; that issue is now closed.
 
 ### Customer-task confirmation — December 9, 2026
 
-Rajveer confirmed that the agreed customer task is: a student chooses a tutor, subject and time, confirms a demo booking, and finds it after reloading. This confirms the workflow described in the Plan; it does not establish review of every implementation detail or task assignment. His independent code/demo-data review remains pending.
+Rajveer confirmed that the agreed customer task is: a student chooses a tutor, subject and time, confirms a demo booking, and finds it after reloading. This confirms the workflow described in the Plan; it does not establish review of every implementation detail or task assignment. The later guided subject-rule review and demo-label check are recorded below; a full independent audit is not claimed.
 
 ### Contribution summary for the final demo — December 9, 2026
 
 - **Rajveer Sharma (@rajveer-r-sharma):** Checked Wyzant and Varsity Tutors homepages; explained why prices and available times should be visible before booking; preferred Version A because tutor details, prices and slots are easier to access. Personally checked both versions using the keyboard and at a narrow width, confirmed the same booking reference and price after reload, and tried confirming without a time. He reported an error and no added booking in that missing-time check. These are his reported checks, not an independent code review or an outside-team usability session.
 - **Jishnu Mukherjee (@JishnuMukh):** Built both booking versions, shared booking rules, saved-booking functionality, automated tests and publishing checks with AI assistance. The earlier team record describes his outside-classmate feedback and improvement round.
-- **Assistance and limits:** Codex helped Rajveer document his research and checks and explained a booking validation rule. Rajveer's independent code/demo-data review and outstanding reviewer follow-ups remain pending. This summary consolidates the existing record and chat observations; it does not claim new testing.
+- **Assistance and limits:** Codex helped Rajveer document his research and checks and explained a booking validation rule. The later guided subject-rule review and demo-label check are recorded below. Issue #2 and outside-reviewer attribution remain pending. This summary consolidates the existing record and chat observations; it does not claim new testing.
 
 ### Rajveer’s real-phone check
 
 Rajveer confirmed checking both Version A and Version B on a real phone. The text was readable, the booking controls were usable, and nothing was cut off. This is his reported observation, separate from automated phone-width checks. It supersedes the earlier real-phone-check-pending entries; it does not claim a new timed test or an independent code review.
 
-Still outstanding: independent code/demo-data review, confirmation of the remaining task assignments, and source-feedback replies/retries.
+See the later contribution confirmation and guided review below. Remaining feedback is Jishnu’s issue #2 retry and outside-reviewer attribution/link; a full independent code audit or confirmation of every future assignment is not claimed.
 
 ### Contribution confirmation, guided rule review and source retry
 
@@ -379,3 +379,7 @@ For the demo-data check, Rajveer read the notice: “Demo only. The tutors, pric
 For [issue #5](https://github.com/JishnuMukh/IS117-group-business/issues/5), Rajveer confirmed that the revised homepage description matches what he saw: a chat asks what help is needed, visitors are directed to contact the team about pricing and availability, and no prices or open time slots are shown. This retry covers those homepage statements only; it does not establish what other pages show or that registration is required. The decision is to keep that limited wording and retain subject fit alongside price/time visibility as something to test.
 
 The earlier pending source-review, contribution-discussion and demo-label-check entries are superseded by this follow-up. The guided code review is recorded at its actual scope. Jishnu’s retry for issue #2 remains pending while he is unavailable. The outside-classmate review and retry still need a clear reviewer attribution and feedback link. No Canvas submission is claimed here.
+
+## Current technical verification
+
+Group PRs #6, #7 and #8 are merged. The publishing failure cleared on a fresh run: [main checks and publication succeeded](https://github.com/JishnuMukh/IS117-group-business/actions/runs/48430007440), with 21 rule/server tests and 27 browser tests passing. Both live versions and their supporting files matched the merged code. This is automated/assistant verification, separate from the learner and outside-reviewer observations above.
