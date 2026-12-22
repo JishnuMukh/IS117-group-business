@@ -405,3 +405,14 @@ The earlier pending source-review, contribution-discussion and demo-label-check 
 ## Current technical verification
 
 Group PRs #6, #7 and #8 are merged. The publishing failure cleared on a fresh run: [main checks and publication succeeded](https://github.com/JishnuMukh/IS117-group-business/actions/runs/48430007440), with 21 rule/server tests and 27 browser tests passing. Both live versions and their supporting files matched the merged code. This is automated/assistant verification, separate from the learner and outside-reviewer observations above.
+
+## Later change: new look for Version A
+
+Added on 2026-12-22 by Jishnu. This is a new section; the sections above describe the earlier design.
+
+Version A has its own stylesheet, `public/version-a.css`, plus photos, new fonts and a short How it works section. The booking rules, tutors, prices, times and Version B are unchanged. The tutor photos show the subject instead of a person, because the tutors are made up. On wide screens the chosen time and the confirm button stay beside the tutor list. The link to Version B moved from the menu to the footer.
+
+- **Photos:** Pexels, free to use, by Andy Barbour, Ivan S, Nothing Ahead, Daniil Komov, Kindel Media, Vitaly Gariev and Lukas Blazek.
+- **Fonts:** Bricolage Grotesque and Figtree, SIL Open Font License, stored in `public/fonts/`.
+- **Checks:** the same rule, booking, keyboard, phone-width and accessibility tests run on the new page, with one new test for the photos and the Version B link.
+- **Still open:** no classmate has tried the new look, and it has not been checked by hand on a real phone.

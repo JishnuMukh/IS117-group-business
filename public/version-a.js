@@ -14,6 +14,15 @@ import {
   readChoice,
 } from "./ui.js";
 
+// Photos show the subject, not a person, because the tutors are made up.
+const photos = {
+  ava: "images/calculus.jpg",
+  ben: "images/programming.jpg",
+  chloe: "images/chemistry.jpg",
+  dev: "images/physics.jpg",
+  elena: "images/statistics.jpg",
+};
+
 const form = document.querySelector("#booking-form");
 const subjectFilter = document.querySelector("#subject-filter");
 const tutorList = document.querySelector("#tutor-list");
@@ -48,22 +57,39 @@ const renderTutors = (bookings) => {
       const item = document.createElement("li");
       item.className = "tutor-card";
 
+      const photo = document.createElement("img");
+      photo.className = "tutor-photo";
+      photo.src = photos[tutor.id];
+      photo.alt = "";
+      photo.width = 745;
+      photo.height = 402;
+      const body = document.createElement("div");
+      body.className = "tutor-body";
+      const top = document.createElement("div");
+      top.className = "tutor-top";
       const name = document.createElement("h3");
       name.textContent = tutor.name;
-      const details = document.createElement("p");
-      details.className = "tutor-details";
-      details.textContent = `${tutor.subjects.join(", ")} · ${formatPrice(tutor.price)} per session`;
+      const price = document.createElement("p");
+      price.className = "tutor-price";
+      const amount = document.createElement("strong");
+      amount.textContent = formatPrice(tutor.price);
+      price.append(amount, " per session");
+      top.append(name, price);
+      const subjects = document.createElement("p");
+      subjects.className = "tutor-subjects";
+      subjects.textContent = tutor.subjects.join(" and ");
       const note = document.createElement("p");
-      note.className = "tutor-details";
+      note.className = "tutor-note";
       note.textContent = `${sessionNote}.`;
-      item.append(name, details, note);
+      body.append(top, subjects, note);
+      item.append(photo, body);
 
       const slots = openSlots(tutor, bookings);
       if (slots.length === 0) {
         const none = document.createElement("p");
         none.className = "no-times";
         none.textContent = "No open times right now.";
-        item.append(none);
+        body.append(none);
       } else {
         const group = document.createElement("fieldset");
         const legend = document.createElement("legend");
@@ -72,7 +98,7 @@ const renderTutors = (bookings) => {
         options.className = "slot-options";
         slots.forEach((slot) => options.append(createSlotOption(tutor, slot)));
         group.append(legend, options);
-        item.append(group);
+        body.append(group);
       }
       tutorList.append(item);
     });

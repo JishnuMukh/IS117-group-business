@@ -261,3 +261,20 @@ test("a booking saved before subjects were stored still shows up", async ({
     "TUT-ABC234 · Ava, Tue 4:00 PM, $18",
   );
 });
+
+test("Version A: every photo loads and Version B can still be reached", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.locator("#how img").scrollIntoViewIfNeeded();
+  await expect(page.locator("img")).toHaveCount(7);
+  await expect
+    .poll(() =>
+      page
+        .locator("img")
+        .evaluateAll((all) => all.every((img) => img.naturalWidth > 0)),
+    )
+    .toBe(true);
+  await page.getByRole("link", { name: "Compare Version B" }).click();
+  await expect(page).toHaveURL(/version-b\.html$/);
+});

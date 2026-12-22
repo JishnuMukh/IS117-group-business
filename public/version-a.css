@@ -1,0 +1,623 @@
+/* Version A only. Version B keeps styles.css. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("fonts/bricolage-grotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Figtree;
+  src: url("fonts/figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #12302c;
+  --muted: #4a625e;
+  --page: #fff;
+  --tint: #edf4f1;
+  --line: #cddbd6;
+  --green: #0b5c50;
+  --green-dark: #073d35;
+  --sun: #ffc94a;
+  --error: #a31515;
+  --radius: 1rem;
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: Figtree, system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5.2vw, 4.5rem);
+  line-height: 1;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+h3 {
+  font-size: 1.375rem;
+}
+
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--green);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.wrap {
+  width: min(100% - 2.5rem, 76rem);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 20;
+  top: -5rem;
+  left: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--ink);
+  color: #fff;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+  color: #fff;
+}
+
+.demo-notice {
+  padding: 0.5rem 1.25rem;
+  background: var(--green-dark);
+  color: #fff;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--page);
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 4.25rem;
+}
+
+.site-name {
+  font-family: var(--display);
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 3vw, 2rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+#bookings-count {
+  min-width: 1.6rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 1rem;
+  background: var(--sun);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  background: var(--sun);
+}
+
+.hero-text {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 1.5rem;
+  padding: 3rem 1.25rem;
+}
+
+.lead {
+  max-width: 28rem;
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  max-height: 20rem;
+  object-fit: cover;
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0.6rem 1.6rem;
+  border: 0;
+  border-radius: 2rem;
+  background: var(--green-dark);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: var(--green);
+  color: #fff;
+}
+
+/* Tutors */
+#booking-form {
+  padding-block: 4rem;
+}
+
+.tutors-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  margin-bottom: 1.75rem;
+}
+
+.field {
+  width: min(100%, 21rem);
+}
+
+label {
+  font-weight: 600;
+}
+
+select {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  margin-top: 0.35rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--muted);
+  border-radius: 0.75rem;
+  background: var(--page);
+  color: var(--ink);
+  font: inherit;
+}
+
+.booking-layout {
+  display: grid;
+  gap: 2rem;
+}
+
+.tutor-list {
+  display: grid;
+  align-content: start;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tutor-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--page);
+}
+
+.tutor-card:has(input:checked) {
+  border-color: var(--green);
+  box-shadow: 0 0 0 1px var(--green);
+}
+
+.tutor-photo {
+  width: 100%;
+  height: 9rem;
+  object-fit: cover;
+}
+
+.tutor-body {
+  padding: 1.25rem;
+}
+
+.tutor-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+}
+
+.tutor-top h3 {
+  font-size: 1.625rem;
+}
+
+.tutor-price {
+  color: var(--muted);
+}
+
+.tutor-price strong {
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 1.625rem;
+}
+
+.tutor-subjects {
+  font-weight: 600;
+}
+
+.tutor-note,
+.no-times {
+  color: var(--muted);
+}
+
+.no-times {
+  margin-top: 1rem;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 1rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+.slot-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.slot-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.9rem;
+  padding: 0.4rem 1rem 0.4rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  background: var(--tint);
+  cursor: pointer;
+}
+
+.slot-option:hover {
+  border-color: var(--green);
+}
+
+.slot-option:has(input:focus-visible) {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.slot-option:has(input:checked) {
+  border-color: var(--green-dark);
+  background: var(--green-dark);
+  color: #fff;
+}
+
+.slot-option input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--green);
+}
+
+.slot-option input:checked {
+  accent-color: var(--sun);
+}
+
+/* Booking panel: stays in view beside the tutors on wide screens */
+.booking-panel {
+  display: grid;
+  align-self: start;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: var(--tint);
+}
+
+.choice-summary {
+  font-size: 1.125rem;
+}
+
+.field-error {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.field-error[hidden],
+.notice[hidden] {
+  display: none;
+}
+
+.notice {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: var(--page);
+}
+
+.notice > :last-child {
+  margin-top: 0.5rem;
+}
+
+/* Bookings */
+.bookings {
+  padding-block: 3.5rem;
+  background: var(--tint);
+}
+
+.bookings h2 {
+  margin-bottom: 0.75rem;
+}
+
+.booking-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.booking-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  background: var(--page);
+  font-weight: 600;
+}
+
+.text-button {
+  min-height: 2.75rem;
+  padding: 0.4rem 1.1rem;
+  border: 1px solid var(--green);
+  border-radius: 2rem;
+  background: var(--page);
+  color: var(--green);
+  font: inherit;
+  cursor: pointer;
+}
+
+.text-button:hover {
+  background: var(--tint);
+}
+
+.status-line {
+  min-height: 1.6rem;
+  margin-top: 0.75rem;
+}
+
+/* How it works */
+.how {
+  display: grid;
+  gap: 2rem;
+  padding-block: 4.5rem;
+}
+
+.how img {
+  width: 100%;
+  height: 100%;
+  min-height: 15rem;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.steps {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  counter-reset: step;
+  list-style: none;
+}
+
+.steps li {
+  position: relative;
+  padding-left: 3.5rem;
+  counter-increment: step;
+}
+
+.steps li::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--sun);
+  content: counter(step);
+  font-family: var(--display);
+  font-weight: 700;
+}
+
+.step-text {
+  margin-top: 0.25rem;
+  color: var(--muted);
+}
+
+/* Footer */
+.site-footer {
+  padding-block: 2rem;
+  background: var(--green-dark);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.photo-credit {
+  margin-top: 0.5rem;
+}
+
+.footer-link,
+.footer-link:hover {
+  color: #fff;
+}
+
+@media (width < 40rem) {
+  .nav-extra {
+    display: none;
+  }
+
+  .site-name {
+    font-size: 1.2rem;
+  }
+
+  .nav-list {
+    gap: 0.9rem;
+    font-size: 1rem;
+  }
+
+  .tutor-body {
+    padding: 1.1rem;
+  }
+
+  .slot-options {
+    gap: 0.5rem;
+  }
+
+  .slot-option {
+    padding: 0.4rem 0.75rem 0.4rem 0.6rem;
+    font-size: 1rem;
+  }
+}
+
+@media (width >= 40rem) {
+  .tutor-card {
+    display: grid;
+    grid-template-columns: 13rem 1fr;
+  }
+
+  .tutor-photo {
+    height: 100%;
+  }
+
+  .tutor-body {
+    padding: 1.5rem;
+  }
+}
+
+@media (width >= 60rem) {
+  .hero {
+    grid-template-columns: 1fr 1.15fr;
+    min-height: 30rem;
+  }
+
+  .hero-text {
+    padding: 3rem 3rem 3rem max(1.25rem, calc((100vw - 76rem) / 2));
+  }
+
+  .hero-photo {
+    height: 0;
+    min-height: 100%;
+    max-height: none;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr 21rem;
+  }
+
+  .booking-panel {
+    position: sticky;
+    top: 5.75rem;
+  }
+
+  .how {
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

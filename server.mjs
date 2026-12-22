@@ -12,6 +12,8 @@ const types = {
   ".js": "text/javascript; charset=utf-8",
   ".svg": "image/svg+xml",
   ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".woff2": "font/woff2",
   ".ico": "image/x-icon",
   ".json": "application/json; charset=utf-8",
 };
